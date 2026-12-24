@@ -29,7 +29,7 @@ IG Archivo agrega botones de descarga a Instagram. Baja la versión más grande 
 - **Tus guardados:** baja todos los posts y reels que guardaste, sin tope de cantidad.
 - **Solo lo nuevo:** si repetís un perfil o tus guardados, baja únicamente lo que falta.
 - **Repetir historias (opcional):** cada historia se queda hasta que pases vos.
-- **Clic derecho:** las mismas opciones sobre fotos y videos. Con Mayús + clic derecho sale el menú normal.
+- **Clic derecho:** las mismas opciones sobre fotos, reels e historias. Con Mayús + clic derecho sale el menú normal.
 - **Entrar donde quieras:** Instagram puede abrir en tu perfil, Reels o tus guardados en vez del feed.
 - **En español e inglés:** se cambia en el engranaje.
 
@@ -85,7 +85,7 @@ IG Archivo adds download buttons to Instagram. It saves the largest version Inst
 - **Your saved posts:** downloads every post and reel you've saved, however many there are.
 - **Only what's new:** run a profile or your saved posts again and it downloads just what's missing.
 - **Repeat stories (optional):** each story stays until you move on.
-- **Right-click:** the same options on photos and videos. Shift + right-click opens the normal menu.
+- **Right-click:** the same options on photos, reels and stories. Shift + right-click opens the normal menu.
 - **Start where you like:** Instagram can open on your profile, Reels or your saved posts instead of the feed.
 - **In English and Spanish:** change it in the gear menu.
 

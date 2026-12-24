@@ -2,7 +2,7 @@
 // @name         IG Archivo - perfiles completos en máxima calidad
 // @name:en      IG Archivo - full Instagram profiles in the highest quality
 // @namespace    ig-archivo
-// @version      1.8.0
+// @version      1.8.1
 // @icon         data:image/png;base64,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
 // @icon64       data:image/png;base64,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
 // @description  Descarga publicaciones, reels, historias, destacadas, etiquetadas y foto de perfil de Instagram en la mejor calidad disponible. Reanudable, ordenado en carpetas y sin topes: guarda lo que la propia web ya carga.
@@ -31,7 +31,7 @@
 (function () {
     'use strict';
 
-    const VERSION = '1.8.0';
+    const VERSION = '1.8.1';
 
     /* Idioma. Los textos están en español en el código; aquí está su versión en inglés. */
     const EN = {
@@ -1363,7 +1363,15 @@
         const PAUSE = /^(pause|pausar|pausa|pausieren|mettre en pause|пауза|приостановить|一時停止|暂停|暫停|일시정지)/i;
         const PLAY = /^(play|reproducir|reproduzir|riproduci|wiedergeben|abspielen|lire|lecture|воспроизвести|再生|播放|재생)/i;
         const PREV = /^(previous|anterior|precedente|précédent|zurück|назад|前へ|上一|이전)/i;
-        const button = re => { for (const g of document.querySelectorAll('svg[aria-label], [role="button"][aria-label], button[aria-label]')) if (re.test(g.getAttribute('aria-label')) && g.getClientRects().length) return g.closest('button, [role="button"]') || g; return null; };
+        // Al pasar de cuenta conviven dos tarjetas: se elige el botón de la historia que está a la vista.
+        let shown = null;
+        const button = re => {
+            const m = shown?.isConnected ? shown.getBoundingClientRect() : null;
+            const off = g => { const b = g.getBoundingClientRect(), x = b.left + b.width / 2; return m ? Math.max(m.left - x, x - m.right, 0) : 0; };
+            const g = [...document.querySelectorAll('svg[aria-label], [role="button"][aria-label], button[aria-label]')]
+                .filter(x => re.test(x.getAttribute('aria-label')) && x.getClientRects().length).sort((a, b) => off(a) - off(b))[0];
+            return g ? g.closest('button, [role="button"]') || g : null;
+        };
         const press = el => el.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
         const path = () => location.pathname.split('/').filter(Boolean);
         const active = () => cfg.storyLoop && location.pathname.startsWith('/stories/');
@@ -1395,6 +1403,14 @@
             watched.add(v);
             v.addEventListener('timeupdate', () => rewind(v));
         }
+        // Retenida la historia, Instagram no debe enterarse de que el vídeo suena, avanza o vuelve a empezar:
+        // si se entera, su contador arranca otra vez y al final amaga con pasar a la siguiente.
+        for (const t of ['play', 'playing', 'timeupdate', 'seeking', 'seeked', 'ended']) window.addEventListener(t, e => {
+            if (!held || !video || e.target !== video || !active()) return;
+            e.stopImmediatePropagation();
+            if (t === 'timeupdate') rewind(video);
+            if (t === 'ended') { video.currentTime = 0; play(video); }
+        }, true);
         const frame = () => { if (video && active()) { rewind(video); requestAnimationFrame(frame); } else ticking = false; };
         let ticking = false;
 
@@ -1416,11 +1432,12 @@
             const root = [...document.querySelectorAll('section')].filter(x => visibleMedia(x)).pop() || document.body;
             const el = visibleMedia(root);
             if (!el) return;
+            shown = el;
             const sig = id || p[2] + ' ' + (filesOf(el)[0] || el.currentSrc || el.src);
             if (sig !== cur) {
                 // Último recurso: pasó sola a otra del mismo usuario. Si ya cambió de cuenta no se toca, para no acabar en cualquier parte.
                 if (id && curId && p[1] === curUser && !free && now - touched > 1200 && tries < 3) { tries++; held = false; back(); return; }
-                cur = sig; curId = id; curUser = p[1]; since = now; tries = fails = 0; userPaused = free = false;
+                cur = sig; curId = id; curUser = p[1]; since = now; tries = fails = 0; userPaused = free = noHold = false;
                 resume();
                 video = null;
             } else if (now - since > 8000) tries = 0;
@@ -1432,7 +1449,7 @@
             if (free || userPaused) return;
             if (!held) {
                 const ready = isVideo ? el.readyState >= 2 && !el.paused : el.complete !== false;
-                if (ready && now - since > 500 && fails < 2 && !(isVideo && noHold)) { const b = button(PAUSE); if (b) { press(b); held = true; heldAt = now; } }
+                if (ready && now - since > 300 && fails < 2 && !(isVideo && noHold)) { const b = button(PAUSE); if (b) { press(b); held = true; heldAt = now; } }
             } else if (now - heldAt > 600 && button(PAUSE)) {                         // Instagram volvió a su propio ritmo
                 held = false;
                 if (++fails >= 2 && isVideo) noHold = true;

@@ -2,7 +2,7 @@
 // @name         IG Archivo - perfiles completos en máxima calidad
 // @name:en      IG Archivo - full Instagram profiles in the highest quality
 // @namespace    ig-archivo
-// @version      1.8.2
+// @version      1.9.0
 // @icon         data:image/png;base64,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
 // @icon64       data:image/png;base64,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
 // @description  Descarga publicaciones, reels, historias, destacadas, etiquetadas y foto de perfil de Instagram en la mejor calidad disponible. Reanudable, ordenado en carpetas y sin topes: guarda lo que la propia web ya carga.
@@ -31,7 +31,7 @@
 (function () {
     'use strict';
 
-    const VERSION = '1.8.2';
+    const VERSION = '1.9.0';
 
     /* Idioma. Los textos están en español en el código; aquí está su versión en inglés. */
     const EN = {
@@ -1524,6 +1524,10 @@ button{cursor:pointer}
 .view{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
 .hov{width:36px;height:36px;border-radius:10px;border:0;background:#18201ee6;display:grid;place-items:center}
 .hov:hover{background:#2c3f39}
+.onreel{position:fixed;z-index:2147483646;width:44px;height:44px;border-radius:12px;opacity:.55;transition:opacity .15s}
+.onreel:hover,.onreel:focus-visible,.onreel.busy,.onreel.done{opacity:1}
+.onreel.busy svg{animation:iga 1s ease-in-out infinite alternate}
+@keyframes iga{from{opacity:.3}to{opacity:1}}
 .panel{right:84px;bottom:92px;width:360px;max-width:calc(100vw - 100px);max-height:calc(100vh - 112px);overflow:auto;background:#18201e;border:1px solid #34403c;border-radius:16px;padding:16px;font-size:14px;line-height:1.4;box-shadow:0 18px 50px #0008}
 .panel>*+*{margin-top:14px}
 h2{margin:0;font-size:16px;font-weight:650}
@@ -1551,7 +1555,7 @@ select.in{padding-right:4px}
 summary{cursor:pointer;font-size:12px;color:#a5b3ae}
 pre{margin:8px 0 0;max-height:150px;overflow:auto;font:12px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#c8d2ce}
 .toast{left:50%;bottom:32px;transform:translateX(-50%);max-width:90vw;background:#18201e;border:1px solid #3a4642;border-radius:10px;padding:10px 16px;font-size:14px}
-@media (prefers-reduced-motion:reduce){.bar i{transition:none}}`;
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}.onreel.busy svg{animation:none;opacity:.5}}`;
 
     // Botones dentro de la barra de Instagram: heredan su color.
     const INLINE = `
@@ -1692,7 +1696,9 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
         const dockAll = dockBtn(ICON.all, tr`Descargar todas las historias`, () => quickStory(true));
         const dock = h('div', { className: 'dock', hidden: true }, dockAll, dockBtn(ICON.one, tr`Descargar lo que estoy viendo`, () => location.pathname.startsWith('/stories/') ? quickStory() : quickPost(codeIn(location.pathname))));
         const menu = h('div', { className: 'menu', hidden: true, role: 'menu' });
-        root.append(panel, fabs, hov, dock, menu, toastEl);
+        const onReel = h('button', { className: 'hov onreel', title: tr`Descargar este reel`, hidden: true }, icon());
+        onReel.setAttribute('aria-label', tr`Descargar este reel`);
+        root.append(onReel, panel, fabs, hov, dock, menu, toastEl);
         const other = document.getElementById('ig-archivo');
         document.documentElement.append(host);
         // Instagram puede rehacer la página entera y llevarse la interfaz: se vuelve a poner.
@@ -1753,6 +1759,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
         let target = null;
         document.addEventListener('mouseover', e => {
             if (e.target === host) return;
+            if (!onReel.hidden) { hov.hidden = true; return; }
             const a = e.target.closest?.(POST_LINK), art = e.target.closest?.('article');
             let code = null, box = null;
             if (a && !art && a.getBoundingClientRect().height > 100) { code = codeIn(a.getAttribute('href')); box = a; }
@@ -1764,6 +1771,54 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
         }, { passive: true });
         document.addEventListener('scroll', () => { hov.hidden = true; }, { passive: true, capture: true });
         hov.onclick = e => { e.stopPropagation(); if (target) quickPost(target); };
+
+        /* Botón encima del reel ampliado. Se coloca sobre el vídeo que se ve, sin tocar el HTML de Instagram. */
+        const shownPart = v => {
+            const b = v.getBoundingClientRect();
+            return Math.max(0, Math.min(b.right, innerWidth) - Math.max(b.left, 0)) * Math.max(0, Math.min(b.bottom, innerHeight) - Math.max(b.top, 0));
+        };
+        function reelHere() {
+            const viewer = location.pathname.startsWith('/reels/'), code = codeIn(location.pathname);
+            if (!viewer && !(code && /\/reel\//.test(location.pathname))) return null;
+            // En la vista con barra de botones ya están los del post.
+            if (!viewer && [...document.querySelectorAll('[data-iga]')].some(x => x.getClientRects().length)) return null;
+            const v = [...document.querySelectorAll('video')].filter(x => x.getBoundingClientRect().width >= 200 && shownPart(x) > 40000).sort((a, b) => shownPart(b) - shownPart(a))[0];
+            if (!v) return null;
+            const b = v.getBoundingClientRect(), left = Math.max(b.left, 0), top = Math.max(b.top, 0);
+            const over = document.elementFromPoint((left + Math.min(b.right, innerWidth)) / 2, (top + Math.min(b.bottom, innerHeight)) / 2)?.closest('[role="dialog"]');
+            if (over && !over.contains(v)) return null;                            // hay una ventana delante: compartir, comentarios…
+            // Al pasar de reel la dirección puede tardar en cambiar: si se reconoce la portada, manda ella.
+            const names = filesOf(v), known = names.length && [...catalog.values()].find(i => i.code && byFile(i.children, names))?.code;
+            return known || code ? { code: known || code, left, top } : null;
+        }
+        const reelDone = new Set(), reelBusy = new Map();
+        let reelCode = null;
+        function placeReel() {
+            const x = reelHere();
+            reelCode = x && x.code;
+            onReel.hidden = !x;
+            if (!x) return;
+            onReel.style.left = x.left + 12 + 'px'; onReel.style.top = x.top + 12 + 'px';
+            const cls = 'hov onreel' + (reelBusy.get(x.code) ? ' busy' : reelDone.has(x.code) ? ' done' : '');
+            if (onReel.className === cls) return;
+            onReel.className = cls;
+            onReel.replaceChildren(icon(cls.endsWith('done') ? ICON.ok : ICON.one));
+        }
+        onReel.onclick = async e => {
+            e.stopPropagation();
+            placeReel();
+            const code = reelCode;
+            if (!code) return;
+            reelBusy.set(code, (reelBusy.get(code) || 0) + 1); placeReel();
+            const good = await quickPost(code);
+            reelBusy.set(code, reelBusy.get(code) - 1);
+            if (good) { reelDone.add(code); setTimeout(() => { reelDone.delete(code); placeReel(); }, 1500); }
+            placeReel();
+        };
+        let reelFrame = 0;
+        const placeSoon = () => { if (!reelFrame) reelFrame = requestAnimationFrame(() => { reelFrame = 0; placeReel(); }); };
+        for (const t of ['scroll', 'resize']) window.addEventListener(t, placeSoon, { passive: true, capture: true });
+        setInterval(() => { if (!document.hidden) placeReel(); }, 300);
 
         /* Dos botones en la barra de cada publicación, junto a compartir. Se busca por posición, no por clases ni idioma. */
         const common = els => { let p = els[0].parentElement; while (p && !els.every(x => p.contains(x))) p = p.parentElement; return p; };

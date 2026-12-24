@@ -2,7 +2,7 @@
 // @name         IG Archivo - perfiles completos en máxima calidad
 // @name:en      IG Archivo - full Instagram profiles in the highest quality
 // @namespace    ig-archivo
-// @version      1.9.0
+// @version      1.10.0
 // @icon         data:image/png;base64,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
 // @icon64       data:image/png;base64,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
 // @description  Descarga publicaciones, reels, historias, destacadas, etiquetadas y foto de perfil de Instagram en la mejor calidad disponible. Reanudable, ordenado en carpetas y sin topes: guarda lo que la propia web ya carga.
@@ -31,7 +31,7 @@
 (function () {
     'use strict';
 
-    const VERSION = '1.9.0';
+    const VERSION = '1.10.0';
 
     /* Idioma. Los textos están en español en el código; aquí está su versión en inglés. */
     const EN = {
@@ -172,6 +172,11 @@
         "Descargar todo el post": "Download whole post",
         "Descargar todas": "Download all",
         "Descargar este reel": "Download this reel",
+        "Guardados": "Saved posts",
+        "Descargar mis guardados": "Download my saved posts",
+        " guardados": " saved",
+        "Inicia sesión en Instagram para bajar tus guardados": "Log in to Instagram to download your saved posts",
+        "Baja todas las publicaciones y reels que guardaste, estés donde estés": "Downloads every post and reel you saved, from any page",
         "Abrir panel": "Open panel",
         "Olvidar historial y puntos de reanudación": "Forget history and resume points",
         "Historial borrado": "History cleared",
@@ -889,7 +894,7 @@
                 this.part++;
                 const d = new Date(), day = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}.${pad(d.getMinutes())}`;
                 const one = this.quick && this.entries.length === 1 && this.entries[0];
-                const name = one ? `${user}_${one.name.split('/').pop()}` : this.quick ? `${user}_${this.quick}.zip` : `${user} - Instagram ${day}${more || this.part > 1 ? tr` - parte ${this.part}` : ''}.zip`;
+                const name = one ? `${user}_${one.name.split('/').pop()}` : this.quick ? `${user}_${this.quick}.zip` : `${user} - Instagram${this.tag || ''} ${day}${more || this.part > 1 ? tr` - parte ${this.part}` : ''}.zip`;
                 const blob = one ? one.blob : buildZip(this.entries);
                 const ids = this.entries.map(e => e.id), states = [...this.states];
                 this.states.clear();
@@ -1047,6 +1052,7 @@
     /* ───────────── Secciones de un perfil ───────────── */
 
     const LABEL = { avatar: tr`Foto de perfil`, stories: tr`Historias`, destacadas: tr`Destacadas`, posts: tr`Publicaciones`, reels: 'Reels', etiquetadas: tr`Etiquetadas` };
+    Object.defineProperty(LABEL, 'guardados', { value: tr`Guardados` });       // no es una sección de perfil: no lleva casilla
 
     // Recorre una lista paginada guardando el punto exacto para poder reanudar.
     async function paged(u, section, sink, page, pathFor) {
@@ -1116,7 +1122,13 @@
         etiquetadas: (u, sink) => paged(u, 'etiquetadas', sink, async c => {
             const j = await call({ url: `/api/v1/usertags/${u.id}/feed/?count=20${c ? '&max_id=' + encodeURIComponent(c) : ''}` });
             return { items: (j.items || []).map(m => remember(normalize(m))), next: j.more_available ? j.next_max_id : null };
-        }, () => [clean(u.username), 'etiquetadas'])
+        }, () => [clean(u.username), 'etiquetadas']),
+        // Solo tus propios guardados; Instagram los da del último guardado al más antiguo.
+        guardados: (u, sink) => paged(u, 'guardados', sink, async c => {
+            const q = c ? '?max_id=' + encodeURIComponent(c) : '';
+            const j = await either(...['/api/v1/feed/saved/posts/', '/api/v1/feed/saved/'].map(url => async () => { const x = await call({ url: url + q }); return Array.isArray(x.items) ? x : null; }));
+            return { items: j.items.map(m => m.media || m).filter(m => m.pk || m.id).map(m => remember(normalize(m))), next: j.more_available ? j.next_max_id : null };
+        }, () => [clean(u.username), 'guardados'])
     };
     const highlightDir = (title, id) => `${clean(title || 'destacada')}_${id}`;
 
@@ -1187,13 +1199,21 @@
         if (stats.failed === before) setState(sink, key, { complete: true });
     }
 
-    async function runJob(names) {
+    async function whoAmI() {
+        const id = myId();
+        if (!id) throw new Error(tr`Inicia sesión en Instagram para bajar tus guardados`);
+        const username = (myName() || (await call({ url: `/api/v1/users/${id}/info/` })).user?.username || id).toLowerCase();
+        return { id, username };
+    }
+
+    async function runJob(names, mine) {              // mine: en vez de perfiles, tus guardados
         if (job.running) return;
         if (blockLeft()) { ui.status(tr`En reposo por seguridad: faltan ${clock(blockLeft())}`, 'err'); return; }
         let sink;
         try { sink = await getSink('perfil'); } catch (e) { if (e.name !== 'AbortError') ui.status(e.message, 'err'); return; }
         const zip = sink instanceof ZipSink ? sink : null;
         job.zip = zip;
+        if (zip && mine) zip.tag = tr` guardados`;
         const go = async () => {
             Object.assign(job, { running: true, paused: false, stop: false });
             Object.assign(stats, { files: 0, bytes: 0, skipped: 0, failed: 0, best: null, items: 0, total: 0 });
@@ -1203,18 +1223,18 @@
                 for (const name of names) {
                     probe = { tries: 0, gains: 0, seen: 0 };
                     stats.items = stats.total = 0;
-                    ui.log(`── @${name} ──`);
-                    if (cfg.pace === 'libre' && profileHere() !== name) throw new Error(tr`Abre el perfil de @${name} y pulsa descargar ahí`);
+                    ui.log(`── ${mine ? LABEL.guardados : '@' + name} ──`);
+                    if (!mine && cfg.pace === 'libre' && profileHere() !== name) throw new Error(tr`Abre el perfil de @${name} y pulsa descargar ahí`);
                     let u;
-                    try { u = await resolveUser(name); } catch (e) { if (fatal(e)) throw e; problems++; ui.log('✗ ' + e.message); continue; }
+                    try { u = mine ? await whoAmI() : await resolveUser(name); } catch (e) { if (fatal(e)) throw e; problems++; ui.log('✗ ' + e.message); continue; }
                     if (zip && !cfg.onlyNew) for (const k of GM_listValues()) if (k.startsWith(`st:zip:${u.id}:`)) GM_setValue(k, {});
                     try {
                     for (const s of Object.keys(RUN)) {
-                        if (!cfg.sections[s] || (cfg.pace === 'libre' && (s === 'posts' || s === 'reels'))) continue;
-                        ui.section(`@${name} · ${LABEL[s]}`);
+                        if (mine ? s !== 'guardados' : !cfg.sections[s] || (cfg.pace === 'libre' && (s === 'posts' || s === 'reels'))) continue;
+                        ui.section(`@${u.username} · ${LABEL[s]}`);
                         try { await RUN[s](u, sink); } catch (e) { if (fatal(e)) throw e; problems++; ui.log(`✗ ${LABEL[s]}: ${e.message}`); }
                     }
-                    if (cfg.pace === 'libre' && (cfg.sections.posts || cfg.sections.reels)) {
+                    if (!mine && cfg.pace === 'libre' && (cfg.sections.posts || cfg.sections.reels)) {
                         try { await free(u, sink); } catch (e) { if (fatal(e)) throw e; problems++; ui.log('✗ ' + e.message); }
                     }
                     } finally { await zip?.finish(clean(u.username)); }      // también al detener o fallar: lo bajado no se pierde
@@ -1629,6 +1649,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
         const folderBtn = h('button', { className: 'b', textContent: tr`Elegir carpeta`, onclick: () => pickFolder().catch(e => { if (e.name !== 'AbortError') status(e.message, 'err'); }) });
         const here = h('button', { className: 'b main' });
         const start = h('button', { className: 'b main', textContent: tr`Descargar perfil` });
+        const mineBtn = h('button', { className: 'b', style: 'flex:1', textContent: tr`Descargar mis guardados`, title: tr`Baja todas las publicaciones y reels que guardaste, estés donde estés`, onclick: () => runJob([''], true) });
         const pause = h('button', { className: 'b', onclick: () => { job.paused = !job.paused; refresh(); } });
         const stop = h('button', { className: 'b', textContent: tr`Detener`, onclick: () => { job.stop = true; status(tr`Deteniendo al acabar los archivos en curso…`); } });
         const sectionEl = h('div', { className: 'note' }), statusEl = h('div', { role: 'status' });
@@ -1668,6 +1689,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
             h('div', { className: 'row' }, folderName, canFolder() ? folderBtn : null),
             newLine,
             h('div', { className: 'row' }, start, pause, stop),
+            h('div', { className: 'row' }, mineBtn),
             sectionEl, statusEl, bar, nums, h('div', { className: 'row' }, again),
             h('details', {}, h('summary', { textContent: tr`Modo y calidad` }), h('div', { className: 'view', style: 'margin-top:10px' }, h('div', { className: 'two' }, paceSel, qualSel), hint, reqs)),
             h('details', {}, h('summary', { textContent: tr`Registro` }), logEl));
@@ -1737,7 +1759,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
             destSel.querySelector('select').value = dir ? 'carpeta' : 'zip';
             const z = job.running && job.zip;
             folderName.textContent = z ? tr`En el ZIP: ${mb(z.bytes)}${z.saved ? tr` · ${z.saved} ya entregados` : ''}` : dir ? (folder ? tr`Carpeta: ${folder.name}` : tr`Elige una carpeta`) : canFolder() ? tr`Un ZIP con todo el perfil` : tr`Un ZIP con todo el perfil (este navegador no deja elegir carpeta)`;
-            start.hidden = job.running; pause.hidden = stop.hidden = !job.running;
+            start.hidden = job.running; mineBtn.parentNode.hidden = job.running || !myId(); pause.hidden = stop.hidden = !job.running;
             pause.textContent = job.paused ? tr`Continuar` : tr`Pausar`;
             fab.classList.toggle('on', job.running);
             nFiles.textContent = stats.files; nSize.textContent = mb(stats.bytes); nBest.textContent = stats.best ? `${stats.best.w}×${stats.best.h}` : '–';

@@ -62,7 +62,7 @@ Si Instagram avisa de demasiada actividad, el script se detiene.
 
 ### Descargar tus guardados
 
-Tocá el logo desde cualquier página de Instagram y después **Descargar mis guardados**. Si abrís una de tus carpetas de guardados, también podés bajar solo esa. Si lo detenés, la próxima vez sigue donde quedó.
+Abrí tu perfil o tu página de guardados, tocá el logo y después **Descargar mis guardados**. Si abrís una de tus carpetas de guardados, también podés bajar solo esa. Si lo detenés, la próxima vez sigue donde quedó.
 
 ### Tené en cuenta
 
@@ -118,7 +118,7 @@ If Instagram warns about too much activity, the script stops.
 
 ### Download your saved posts
 
-Click the logo from any Instagram page and then **Download my saved posts**. Open one of your saved collections to download just that one. If you stop it, next time it continues where it left off.
+Open your profile or your saved page, click the logo and then **Download my saved posts**. Open one of your saved collections to download just that one. If you stop it, next time it continues where it left off.
 
 ### Keep in mind
 

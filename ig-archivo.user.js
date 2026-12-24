@@ -1,10 +1,12 @@
 // ==UserScript==
 // @name         IG Archivo - perfiles completos en máxima calidad
+// @name:en      IG Archivo - full Instagram profiles in the highest quality
 // @namespace    ig-archivo
-// @version      1.7.1
+// @version      1.8.0
 // @icon         data:image/png;base64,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
 // @icon64       data:image/png;base64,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
 // @description  Descarga publicaciones, reels, historias, destacadas, etiquetadas y foto de perfil de Instagram en la mejor calidad disponible. Reanudable, ordenado en carpetas y sin topes: guarda lo que la propia web ya carga.
+// @description:en Download Instagram posts, reels, stories, highlights, tagged posts and profile pictures in the best quality the web offers. Whole profiles as ZIP, repeat stories, and choose your start page.
 // @match        https://*.instagram.com/*
 // @noframes
 // @run-at       document-start
@@ -29,14 +31,167 @@
 (function () {
     'use strict';
 
-    const VERSION = '1.7.1';
+    const VERSION = '1.8.0';
+
+    /* Idioma. Los textos están en español en el código; aquí está su versión en inglés. */
+    const EN = {
+        "IG Archivo {} no pudo arrancar: {} {}": "IG Archivo {} could not start: {} {}",
+        "En pausa": "Paused",
+        "Instagram pidió frenar. Espera {} antes de seguir.": "Instagram asked to slow down. Wait {} before continuing.",
+        "Tope de peticiones alcanzado, sigo en": "Request limit reached, resuming in",
+        "Descanso": "Break",
+        "Siguiente petición en": "Next request in",
+        "Error de red": "Network error",
+        "Tiempo de espera agotado": "Timed out",
+        "Fallo de red, reintento en": "Network failure, retrying in",
+        "Instagram pide verificar la cuenta. Ábrelo normal, resuélvelo y no descargues hasta mañana.": "Instagram wants to verify your account. Open it normally, resolve it, and don't download until tomorrow.",
+        "Instagram marcó la actividad como inusual. Parado 24 horas para proteger la cuenta.": "Instagram flagged unusual activity. Stopped for 24 hours to protect the account.",
+        "Instagram avisa de demasiadas peticiones. Parado 3 horas para proteger la cuenta.": "Instagram reports too many requests. Stopped for 3 hours to protect the account.",
+        "La sesión no es válida. Inicia sesión en Instagram y vuelve a intentarlo.": "Your session is not valid. Log in to Instagram and try again.",
+        "Instagram falla, reintento en": "Instagram is failing, retrying in",
+        "Respuesta no válida": "Invalid response",
+        "Consulta vacía": "Empty query",
+        "Sin datos": "No data",
+        "No encuentro la cuenta @{}": "Can't find the account @{}",
+        "Servidor inesperado: ": "Unexpected server: ",
+        "Archivo vacío": "Empty file",
+        "Pista no compatible": "Unsupported track",
+        "El servidor no devolvió una imagen": "The server did not return an image",
+        "Vídeo sin enlace vigente": "No working link for this video",
+        "DASH falló ({}); uso el archivo normal": "DASH failed ({}); using the regular file",
+        "Foto sin enlace vigente": "No working link for this photo",
+        " - parte {}": " - part {}",
+        "ZIP entregado: {} ({})": "ZIP delivered: {} ({})",
+        "Sin permiso para escribir en la carpeta": "No permission to write to the folder",
+        "Sin detalle de {}: {}": "No details for {}: {}",
+        "Foto de perfil": "Profile picture",
+        "Historias": "Stories",
+        "Destacadas": "Highlights",
+        "Publicaciones": "Posts",
+        "Etiquetadas": "Tagged",
+        "{}: reanudo donde se quedó": "{}: resuming where it left off",
+        "{}: página {}, {} elementos": "{}: page {}, {} items",
+        "{}: al día, lo anterior ya estaba guardado": "{}: up to date, everything older was already saved",
+        "{}: {} con error; se reintentan en la próxima pasada": "{}: {} failed; they will be retried next time",
+        "Sin foto de perfil": "No profile picture",
+        "Historias: {} activas": "Stories: {} active",
+        "Destacadas: {} grupos": "Highlights: {} groups",
+        "Capturados {} elementos de la página": "Captured {} items from the page",
+        "Instagram avisó a la web de demasiadas peticiones. Paro 3 horas; al volver sigue con lo que falte.": "Instagram told the page there were too many requests. Stopping for 3 hours; it will continue with what's missing.",
+        "Saliste del perfil: vuelve a él y pulsa descargar para seguir": "You left the profile: go back to it and press download to continue",
+        "Desplazando la página": "Scrolling the page",
+        "{}: no hay pestaña en este perfil": "{}: this profile has no such tab",
+        "Instagram mostró {} de {} publicaciones. Recarga la página y pulsa otra vez para completar.": "Instagram showed {} of {} posts. Reload the page and press again to complete it.",
+        "En reposo por seguridad: faltan {}": "Resting for safety: {} left",
+        "Terminado": "Done",
+        "Abre el perfil de @{} y pulsa descargar ahí": "Open @{}'s profile and press download there",
+        "No hay nada nuevo que bajar. Para bajarlo todo otra vez, desmarca «Solo lo nuevo».": "Nothing new to download. To download everything again, uncheck “Only what's new”.",
+        "Terminado: {} ZIP en Descargas o donde lo hayas guardado": "Done: {} ZIP in Downloads or wherever you saved it",
+        "Terminado con {} errores (mira el registro)": "Finished with {} errors (check the log)",
+        "Detenido. Lo bajado hasta aquí está en el ZIP; al volver a iniciar sigue con lo que falta.": "Stopped. What was downloaded so far is in the ZIP; starting again continues with the rest.",
+        "Detenido. Al volver a iniciar sigue donde estaba.": "Stopped. Starting again continues where it left off.",
+        "Ya hay una descarga en otra pestaña": "A download is already running in another tab",
+        " · hasta {}×{}": " · up to {}×{}",
+        "Guardado: {} archivo{}{}": "Saved: {} file{}{}",
+        "No había nada que guardar": "There was nothing to save",
+        "No reconozco esta publicación": "I can't recognize this post",
+        "No pude saber cuál estás viendo. Usa «Descargar todo»": "Couldn't tell which one you're viewing. Use “Download whole post”",
+        "Descargando": "Downloading",
+        "No hay historias": "No stories",
+        "No pude saber cuál estás viendo. Usa «Descargar todas»": "Couldn't tell which one you're viewing. Use “Download all”",
+        "Descargando historia": "Downloading story",
+        "usuario, otro_usuario": "username, another_user",
+        "Modo": "Mode",
+        "Libre, sin topes": "Free, no limits",
+        "Directo, sin topes": "Direct, no limits",
+        "Directo, con topes": "Direct, with limits",
+        "Calidad de foto": "Photo quality",
+        "Automática": "Automatic",
+        "Revisar cada una": "Check every one",
+        "Rápida": "Fast",
+        "Vídeo": "Video",
+        "Máxima resolución": "Highest resolution",
+        "Compatible (H.264)": "Compatible (H.264)",
+        "Solo lo nuevo desde la última vez": "Only what's new since last time",
+        "Guardar como": "Save as",
+        "Archivo ZIP": "ZIP file",
+        "Carpeta que elijas": "Folder you choose",
+        "Volver a guardar el último ZIP": "Save the last ZIP again",
+        "Elegir carpeta": "Choose folder",
+        "Descargar perfil": "Download profile",
+        "Detener": "Stop",
+        "Deteniendo al acabar los archivos en curso…": "Stopping once current files finish…",
+        "archivos": "files",
+        "descargado": "downloaded",
+        "foto mayor": "largest photo",
+        "Al entrar en Instagram, abrir": "When opening Instagram, go to",
+        "El feed (normal)": "The feed (normal)",
+        "Mi perfil": "My profile",
+        "Mis guardados": "My saved posts",
+        "Otra cuenta": "Another account",
+        "Ese usuario no es válido": "That username is not valid",
+        "Post con varias fotos": "Posts with several photos",
+        "Un solo ZIP": "A single ZIP",
+        "Archivos sueltos": "Separate files",
+        "Tamaño máximo de cada ZIP": "Maximum size of each ZIP",
+        "500 MB (recomendado)": "500 MB (recommended)",
+        "2 GB (usa mucha memoria)": "2 GB (uses a lot of memory)",
+        "Repetir cada historia hasta que yo pase": "Repeat each story until I move on",
+        "Menú de descarga con clic derecho": "Right-click download menu",
+        "Perfiles: guardar texto y datos (.json)": "Profiles: save text and data (.json)",
+        "Usuario": "Username",
+        "Modo y calidad": "Mode and quality",
+        "Registro": "Log",
+        "Cerrar": "Close",
+        "Ajustes": "Settings",
+        "IG Archivo: descargar perfil": "IG Archivo: download profile",
+        "Abrir IG Archivo, descargar perfil": "Open IG Archivo, download profile",
+        "IG Archivo: ajustes": "IG Archivo: settings",
+        "Descargar en máxima calidad": "Download in highest quality",
+        "Descargar todas las historias": "Download all stories",
+        "Descargar lo que estoy viendo": "Download what I'm viewing",
+        "Escribe un usuario o abre un perfil": "Type a username or open a profile",
+        "El modo libre va perfil por perfil": "Free mode works one profile at a time",
+        "Como las apps modificadas: guarda lo que Instagram ya carga al desplazarse. Abre el perfil y deja la pestaña a la vista.": "Like modded apps: saves what Instagram already loads while scrolling. Open the profile and keep the tab visible.",
+        "Consulta el perfil sin desplazar. Más rápido y admite varios perfiles, pero es lo que más puede marcar la cuenta.": "Queries the profile without scrolling. Faster and supports several profiles, but it's the most likely to get the account flagged.",
+        "Consulta el perfil con pausas largas y topes por hora y día.": "Queries the profile with long pauses and hourly and daily limits.",
+        "Usuario de esa cuenta": "That account's username",
+        "Tu usuario": "Your username",
+        "Descargar esta historia": "Download this story",
+        "Descargar esta publicación": "Download this post",
+        " · {} ya entregados": " · {} already delivered",
+        "En el ZIP: {}{}": "In the ZIP: {}{}",
+        "Carpeta: {}": "Folder: {}",
+        "Elige una carpeta": "Choose a folder",
+        "Un ZIP con todo el perfil": "One ZIP with the whole profile",
+        "Un ZIP con todo el perfil (este navegador no deja elegir carpeta)": "One ZIP with the whole profile (this browser can't choose a folder)",
+        "Continuar": "Resume",
+        "Pausar": "Pause",
+        "Consultas extra con tu cuenta: {}{} esta hora · {}{} hoy": "Extra requests with your account: {}{} this hour · {}{} today",
+        " · {} ya guardadas": " · {} already saved",
+        "Descargar todo el post": "Download whole post",
+        "Descargar todas": "Download all",
+        "Descargar este reel": "Download this reel",
+        "Abrir panel": "Open panel",
+        "Olvidar historial y puntos de reanudación": "Forget history and resume points",
+        "Historial borrado": "History cleared",
+        "Tienes dos copias de IG Archivo activas. Borra la antigua en Tampermonkey.": "You have two copies of IG Archivo running. Delete the old one in Tampermonkey.",
+        "IG Archivo {} está funcionando": "IG Archivo {} is running"
+    };
+    // Quien ya lo usaba sigue en español; en una instalación nueva decide el idioma del navegador.
+    let LANG = GM_getValue('lang', '');
+    if (!LANG) GM_setValue('lang', LANG = GM_getValue('version', '') || /^(es|ca|gl|eu|pt)/i.test(navigator.language) ? 'es' : 'en');
+    function tr(parts, ...values) {
+        const key = parts.join('{}'), out = (LANG === 'en' && EN[key] || key).split('{}');
+        return out.reduce((all, p, i) => all + p + (i < values.length ? values[i] : ''), '');
+    }
     console.info(`[IG Archivo] ${VERSION} arrancando`);
 
     // Cualquier fallo de arranque se muestra en pantalla en vez de no aparecer nada.
     function showError(e) {
         console.error('[IG Archivo]', e);
         const box = document.createElement('div');
-        box.textContent = `IG Archivo ${VERSION} no pudo arrancar: ${e?.message || e} ${String(e?.stack || '').slice(0, 300)}`;
+        box.textContent = tr`IG Archivo ${VERSION} no pudo arrancar: ${e?.message || e} ${String(e?.stack || '').slice(0, 300)}`;
         box.style.cssText = 'position:fixed;z-index:2147483647;left:16px;bottom:16px;max-width:420px;padding:12px;background:#7a1f1f;color:#fff;font:14px sans-serif;border-radius:8px;user-select:text';
         document.documentElement.append(box);
     }
@@ -56,7 +211,7 @@
         libre: { gap: [2e3, 4500], every: [40, 60], rest: [10e3, 25e3], hour: Infinity, day: Infinity },
         directo: { gap: [2e3, 4500], every: [40, 60], rest: [10e3, 25e3], hour: Infinity, day: Infinity }
     };
-    const QUICK_GAP = 1500;
+    const QUICK_GAP = 400;
     const SCROLL_GAP = [1400, 3200];
     const PARALLEL = 3;
 
@@ -309,7 +464,7 @@
         const end = Date.now() + ms;
         while (Date.now() < end || job.paused) {
             if (job.stop) throw new Stop();
-            ui.status(job.paused ? 'En pausa' : ms > 2500 && label ? `${label} · ${clock(end - Date.now())}` : null);
+            ui.status(job.paused ? tr`En pausa` : ms > 2500 && label ? `${label} · ${clock(end - Date.now())}` : null);
             await wait(Math.min(job.paused ? 400 : Math.max(20, end - Date.now()), 500));
         }
         if (job.stop) throw new Stop();
@@ -322,7 +477,7 @@
     }
 
     async function throttle(quick) {
-        if (blockLeft()) throw new Blocked(`Instagram pidió frenar. Espera ${clock(blockLeft())} antes de seguir.`);
+        if (blockLeft()) throw new Blocked(tr`Instagram pidió frenar. Espera ${clock(blockLeft())} antes de seguir.`);
         reqLog = GM_getValue('reqLog', []).filter(t => t > Date.now() - 864e5);
         if (quick) {
             await wait(Math.max(0, QUICK_GAP - (Date.now() - lastReq)));
@@ -330,11 +485,11 @@
             const p = paceNow();
             for (const [n, ms] of [[p.day, 864e5], [p.hour, 36e5]]) {
                 const inWin = reqLog.filter(t => t > Date.now() - ms);
-                if (inWin.length >= n) await sleep(inWin[inWin.length - n] + ms - Date.now(), 'Tope de peticiones alcanzado, sigo en');
+                if (inWin.length >= n) await sleep(inWin[inWin.length - n] + ms - Date.now(), tr`Tope de peticiones alcanzado, sigo en`);
             }
             let gap = rand(p.gap) - (Date.now() - lastReq);
-            if (++sinceRest >= restAt) { sinceRest = 0; restAt = rand(p.every); gap += rand(p.rest); await sleep(gap, 'Descanso'); }
-            else if (gap > 0) await sleep(gap, 'Siguiente petición en');
+            if (++sinceRest >= restAt) { sinceRest = 0; restAt = rand(p.every); gap += rand(p.rest); await sleep(gap, tr`Descanso`); }
+            else if (gap > 0) await sleep(gap, tr`Siguiente petición en`);
         }
         lastReq = Date.now();
         reqLog = [...GM_getValue('reqLog', []).filter(t => t > Date.now() - 864e5), lastReq];
@@ -342,7 +497,29 @@
         ui.refresh();
     }
 
-    const gm = o => new Promise((ok, ko) => GM_xmlhttpRequest({ timeout: 60e3, ...o, onload: ok, onerror: () => ko(new Error('Error de red')), ontimeout: () => ko(new Error('Tiempo de espera agotado')) }));
+    const gm = ({ late, ...o }) => new Promise((ok, ko) => {
+        if (late) setTimeout(() => ko(new Error(tr`Tiempo de espera agotado`)), late);      // por si el gestor no avisa
+        GM_xmlhttpRequest({ timeout: 60e3, ...o, onload: ok, onerror: () => ko(new Error(tr`Error de red`)), ontimeout: () => ko(new Error(tr`Tiempo de espera agotado`)) });
+    });
+
+    // Dos caminos: Tampermonkey (permite más cabeceras) y la propia página. Si uno falla o se cuelga, se usa el otro y se recuerda.
+    const rawFetch = window.fetch.bind(window);
+    async function timed(ms, fn) {
+        const c = new AbortController(), t = setTimeout(() => c.abort(), ms);
+        try { return await fn(c.signal, () => clearTimeout(t)); } finally { clearTimeout(t); }
+    }
+    let gmBroken = false;
+    async function request(o, quick) {
+        const ms = quick === 'soft' ? 2500 : quick ? 5000 : 45e3;
+        const byGM = () => gm({ ...o, timeout: ms, late: ms + 1000 });
+        const byPage = () => timed(ms, async signal => {
+            const headers = Object.fromEntries(Object.entries(o.headers).filter(([k]) => !/^sec-/i.test(k)));
+            const r = await rawFetch(o.url, { method: o.method, headers, body: o.data, credentials: 'include', signal });
+            return { status: r.status, finalUrl: r.url, responseText: await r.text() };
+        });
+        try { return await (gmBroken ? byPage : byGM)(); }
+        catch { const r = await (gmBroken ? byGM : byPage)(); gmBroken = !gmBroken; return r; }
+    }
 
     const pageText = re => { for (const s of document.querySelectorAll('script[type="application/json"]')) { const m = s.textContent.match(re); if (m) return m[1]; } return ''; };
     const appId = () => pageText(/"APP_ID":"(\d+)"/) || '936619743392459';
@@ -361,26 +538,26 @@
             await throttle(quick);
             let r;
             try {
-                r = await gm({
+                r = await request({
                     method: form ? 'POST' : 'GET', url: new URL(url, location.origin).href,
                     headers: { ...(html ? { Accept: 'text/html' } : headers()), ...(form ? { 'Content-Type': 'application/x-www-form-urlencoded' } : {}), ...extra },
                     data: form ? new URLSearchParams(form).toString() : undefined
-                });
+                }, quick);
             } catch (e) {
-                if (attempt >= 2) throw e;
-                await (quick ? wait(3000) : sleep(15e3 * (attempt + 1), 'Fallo de red, reintento en'));
+                if (attempt >= (quick === 'soft' ? 0 : quick ? 1 : 2)) throw e;
+                await (quick ? wait(500) : sleep(15e3 * (attempt + 1), tr`Fallo de red, reintento en`));
                 continue;
             }
             const text = r.responseText || '', at = r.finalUrl || '', json = html ? null : parse(text);
             const msg = String(json?.message || '') + ' ' + String(json?.errors?.[0]?.message || '');
-            if (/\/(challenge|checkpoint)\/|\/accounts\/suspended|\/auth_platform\//.test(at) || /checkpoint_required|challenge_required/.test(msg)) block('Instagram pide verificar la cuenta. Ábrelo normal, resuélvelo y no descargues hasta mañana.', 24);
-            if (/feedback_required/.test(msg) || json?.spam) block('Instagram marcó la actividad como inusual. Parado 24 horas para proteger la cuenta.', 24);
-            if (r.status === 429 || /wait a few minutes|rate limit/i.test(msg)) block('Instagram avisa de demasiadas peticiones. Parado 3 horas para proteger la cuenta.', 3);
-            if (/\/accounts\/login/.test(at) || /login_required/.test(msg) || json?.require_login) block('La sesión no es válida. Inicia sesión en Instagram y vuelve a intentarlo.', 0);
-            if (r.status >= 500 && attempt < 2) { await (quick ? wait(3000) : sleep(30e3 * (attempt + 1), 'Instagram falla, reintento en')); continue; }
+            if (/\/(challenge|checkpoint)\/|\/accounts\/suspended|\/auth_platform\//.test(at) || /checkpoint_required|challenge_required/.test(msg)) block(tr`Instagram pide verificar la cuenta. Ábrelo normal, resuélvelo y no descargues hasta mañana.`, 24);
+            if (/feedback_required/.test(msg) || json?.spam) block(tr`Instagram marcó la actividad como inusual. Parado 24 horas para proteger la cuenta.`, 24);
+            if (r.status === 429 || /wait a few minutes|rate limit/i.test(msg)) block(tr`Instagram avisa de demasiadas peticiones. Parado 3 horas para proteger la cuenta.`, 3);
+            if (/\/accounts\/login/.test(at) || /login_required/.test(msg) || json?.require_login) block(tr`La sesión no es válida. Inicia sesión en Instagram y vuelve a intentarlo.`, 0);
+            if (r.status >= 500 && attempt < 2 && quick !== 'soft') { await (quick ? wait(1000) : sleep(30e3 * (attempt + 1), tr`Instagram falla, reintento en`)); continue; }
             if (r.status >= 400) throw new Error(`HTTP ${r.status} ${msg.trim()}`.trim());
             if (html) return text;
-            if (!json) throw new Error('Respuesta no válida');
+            if (!json) throw new Error(tr`Respuesta no válida`);
             return json;
         }
     }
@@ -398,7 +575,7 @@
             av: cookie('ds_user_id') || '0', __user: '0', __a: '1', __d: 'www', __comet_req: '7', dpr: '3',
             fb_dtsg: dtsg, lsd, jazoest: '2' + [...dtsg].reduce((s, c) => s + c.charCodeAt(0), 0)
         };
-        const docs = [...new Set([q.doc, docIds[q.name]].filter(Boolean))];
+        const docs = [...new Set([q.doc, docIds[q.name]].filter(Boolean))].slice(0, quick === 'soft' ? 1 : 2);
         let err;
         for (const doc_id of docs) {
             try {
@@ -408,7 +585,7 @@
                 });
                 const root = [].concat(j).find(x => x?.data?.[q.root])?.data[q.root];
                 if (root) return root;
-                err = new Error('Consulta vacía');
+                err = new Error(tr`Consulta vacía`);
             } catch (e) { if (e instanceof Blocked || e instanceof Stop) throw e; err = e; }
         }
         throw err;
@@ -418,17 +595,19 @@
     async function either(...fns) {
         let err;
         for (const f of fns) { try { const v = await f(); if (v) return v; } catch (e) { if (fatal(e)) throw e; err = e; } }
-        throw err || new Error('Sin datos');
+        throw err || new Error(tr`Sin datos`);
     }
 
     const detail = (it, quick) => either(
         async () => {
             if (!it.code) return null;
             const m = (await graphql(Q.post, { shortcode: it.code, __relay_internal__pv__PolarisLinksInMediaEnabledrelayprovider: true }, quick)).items?.[0];
-            return m && remember(normalize(m));
+            return m && complete(m);
         },
-        async () => { const m = (await call({ url: `/api/v1/media/${it.pk}/info/`, quick })).items?.[0]; return m && remember(normalize(m)); }
+        async () => { const m = quick !== 'soft' && (await call({ url: `/api/v1/media/${it.pk}/info/`, quick })).items?.[0]; return m && complete(m); }
     );
+    // Ya consultado: no hace falta volver a pedirlo para otra foto del mismo post.
+    const complete = m => { const it = remember(normalize(m)); it.full = true; return it; };
 
     async function resolveUser(name, quick) {
         name = name.toLowerCase();
@@ -441,7 +620,7 @@
                 const u = (await call({ url: '/web/search/topsearch/?query=' + encodeURIComponent(name), quick })).users?.find(x => x.user?.username?.toLowerCase() === name)?.user;
                 return u && String(u.pk ?? u.id);
             }
-        ).catch(e => { if (fatal(e)) throw e; throw new Error(`No encuentro la cuenta @${name}`); });
+        ).catch(e => { if (fatal(e)) throw e; throw new Error(tr`No encuentro la cuenta @${name}`); });
         userIds.set(name, id);
         return { username: name, id };
     }
@@ -504,18 +683,32 @@
 
     /* ───────────── Descarga ───────────── */
 
-    async function fetchBlob(url) {
+    const inFlight = new Map();                       // url -> promesa, para no bajar dos veces lo mismo
+    function fetchBlob(url, keep) {
+        const had = inFlight.get(url);
+        if (had) return had;
+        const p = download(url);
+        if (keep) { inFlight.set(url, p); setTimeout(() => inFlight.delete(url), 30e3); p.catch(() => inFlight.delete(url)); }
+        return p;
+    }
+    let cdnByGM = false;
+    async function download(url) {
         const host = new URL(url).hostname;
-        if (!/\.(cdninstagram\.com|fbcdn\.net)$/.test(host)) throw new Error('Servidor inesperado: ' + host);
+        if (!/\.(cdninstagram\.com|fbcdn\.net)$/.test(host)) throw new Error(tr`Servidor inesperado: ` + host);
+        // La página baja del mismo servidor que ya usa para mostrar la foto, sin cookies y sin pasar por el gestor.
+        const byPage = () => timed(12e3, async (signal, started) => { const r = await rawFetch(url, { credentials: 'omit', signal }); started(); return { status: r.status, response: r.ok ? await r.blob() : null }; });
+        const byGM = () => gm({ url, method: 'GET', responseType: 'blob', anonymous: true, timeout: 5 * 60e3, late: 5 * 60e3 + 1000 });
         for (let i = 0; ; i++) {
             try {
-                const r = await gm({ url, method: 'GET', responseType: 'blob', anonymous: true, timeout: 15 * 60e3 });
+                let r;
+                try { r = await (cdnByGM ? byGM : byPage)(); }
+                catch { r = await (cdnByGM ? byPage : byGM)(); cdnByGM = !cdnByGM; }
                 if (r.status !== 200) throw Object.assign(new Error('CDN HTTP ' + r.status), { gone: r.status === 403 || r.status === 404 || r.status === 410 });
-                if (!r.response?.size) throw new Error('Archivo vacío');
+                if (!r.response?.size) throw new Error(tr`Archivo vacío`);
                 return r.response;
             } catch (e) {
                 if (e.gone || i >= 2 || job.stop) throw e;
-                await wait(2000 * (i + 1));
+                await wait(700 * (i + 1));
             }
         }
     }
@@ -525,7 +718,7 @@
         const load = b => new B.Input({ formats: [B.MP4], source: new B.BlobSource(b) });
         const vt = await load(videoBlob).getPrimaryVideoTrack();
         const at = audioBlob && await load(audioBlob).getPrimaryAudioTrack();
-        if (!vt?.codec || (audioBlob && !at?.codec)) throw new Error('Pista no compatible');
+        if (!vt?.codec || (audioBlob && !at?.codec)) throw new Error(tr`Pista no compatible`);
         const out = new B.Output({ format: new B.Mp4OutputFormat({ fastStart: 'in-memory' }), target: new B.BufferTarget() });
         const vs = new B.EncodedVideoPacketSource(vt.codec), as = at && new B.EncodedAudioPacketSource(at.codec);
         out.addVideoTrack(vs, { rotation: vt.rotation || 0 });
@@ -552,27 +745,27 @@
         if (s.startsWith('GIF8')) return 'gif';
         if (s.slice(4, 8) === 'ftyp') return /hei[cxs]|mif1/.test(s.slice(8, 12)) ? 'heic' : /avi[fs]/.test(s.slice(8, 12)) ? 'avif' : 'mp4';
         if (video) return 'mp4';
-        throw new Error('El servidor no devolvió una imagen');
+        throw new Error(tr`El servidor no devolvió una imagen`);
     }
 
     // Descarga un elemento en su mejor versión. Devuelve {blob, w, h, via}.
     async function grab(c) {
         if (c.video) {
             const p = bestVideo(c);
-            if (!p) throw Object.assign(new Error('Vídeo sin enlace vigente'), { gone: true });
+            if (!p) throw Object.assign(new Error(tr`Vídeo sin enlace vigente`), { gone: true });
             if (p.dash) {
                 try {
                     const [v, a] = await Promise.all([fetchBlob(p.dash.url), p.audio ? fetchBlob(p.audio.url) : null]);
                     return { blob: await mux(v, a), w: p.dash.w, h: p.dash.h, via: 'dash' };
                 } catch (e) {
                     if (!p.prog) throw e;
-                    ui.log(`DASH falló (${e.message}); uso el archivo normal`);
+                    ui.log(tr`DASH falló (${e.message}); uso el archivo normal`);
                 }
             }
             return { blob: await fetchBlob(p.prog.url), w: p.prog.w, h: p.prog.h, via: 'normal' };
         }
         const i = bestImage(c);
-        if (!i) throw Object.assign(new Error('Foto sin enlace vigente'), { gone: true });
+        if (!i) throw Object.assign(new Error(tr`Foto sin enlace vigente`), { gone: true });
         const blob = await fetchBlob(i.url);
         let w = i.w, h = i.h;
         try { const bm = await createImageBitmap(blob); w = bm.width; h = bm.height; bm.close(); } catch { /* formato no decodificable aquí */ }
@@ -626,8 +819,8 @@
         setTimeout(() => URL.revokeObjectURL(url), 10 * 60e3);      // margen por si el diálogo queda abierto un rato
     }
     // De uno en uno: si se piden muchos a la vez, el navegador descarta algunos sin avisar.
-    let deliveries = Promise.resolve();
-    const deliver = (blob, name, then) => (deliveries = deliveries.then(async () => { saveFile(blob, name); then?.(); await wait(700); }));
+    let deliveries = Promise.resolve(), lastDelivery = 0;
+    const deliver = (blob, name, then) => (deliveries = deliveries.then(async () => { await wait(Math.max(0, lastDelivery + 700 - Date.now())); saveFile(blob, name); lastDelivery = Date.now(); then?.(); }));
 
     // Archivos sueltos en Descargas, sin crear carpetas.
     class DownloadSink {
@@ -663,6 +856,11 @@
         return new Blob([...body, ...dir, le([4, 0x06054b50], [2, 0], [2, 0], [2, entries.length], [2, entries.length], [4, dirSize], [4, at], [2, 0])], { type: 'application/zip' });
     }
 
+    // El identificador no cambia con el idioma, para no volver a bajar lo mismo; solo el nombre visible.
+    const zipName = (path, stem, ext) => {
+        const seg = LANG === 'en' ? path.map((p, i) => (i && { destacadas: 'highlights', etiquetadas: 'tagged' }[p]) || p) : path;
+        return [...seg, LANG === 'en' ? stem.replace(/^perfil_/, 'profile_') : stem].join('/') + '.' + ext;
+    };
     let lastZip = null;                               // para volver a guardarlo si se canceló el diálogo
     class ZipSink {
         constructor(quick) { this.quick = quick; this.key = 'zip'; this.hist = new Map(); this.run = new Set(); this.states = new Map(); this.entries = []; this.bytes = 0; this.part = 0; this.saved = 0; }
@@ -678,7 +876,7 @@
         async write(path, stem, ext, blob) {
             const crc = await crc32(blob), id = [...path, stem].join('/');
             if (!this.quick && this.entries.length && (this.bytes + blob.size > cfg.zipMB * 1e6 || this.entries.length >= 60000)) this.flush(path[0], true);
-            this.entries.push({ id, name: `${id}.${ext}`, blob, crc });
+            this.entries.push({ id, name: zipName(path, stem, ext), blob, crc });
             this.bytes += blob.size;
             this.run.add(id);
         }
@@ -688,13 +886,13 @@
                 this.part++;
                 const d = new Date(), day = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}.${pad(d.getMinutes())}`;
                 const one = this.quick && this.entries.length === 1 && this.entries[0];
-                const name = one ? `${user}_${one.name.split('/').pop()}` : this.quick ? `${user}_${this.quick}.zip` : `${user} - Instagram ${day}${more || this.part > 1 ? ` - parte ${this.part}` : ''}.zip`;
+                const name = one ? `${user}_${one.name.split('/').pop()}` : this.quick ? `${user}_${this.quick}.zip` : `${user} - Instagram ${day}${more || this.part > 1 ? tr` - parte ${this.part}` : ''}.zip`;
                 const blob = one ? one.blob : buildZip(this.entries);
                 const ids = this.entries.map(e => e.id), states = [...this.states];
                 this.states.clear();
                 deliver(blob, name, this.quick ? null : () => {
                     lastZip = { blob, name };
-                    ui.log(`ZIP entregado: ${name} (${mb(blob.size)})`);
+                    ui.log(tr`ZIP entregado: ${name} (${mb(blob.size)})`);
                     const k = 'hist:z:' + user;
                     GM_setValue(k, [...new Set([...GM_getValue(k, []), ...ids])]);
                     for (const [q, v] of states) GM_setValue(q, v);
@@ -720,7 +918,7 @@
         if (toFolder()) {
             if (!folder && kind === 'perfil') await pickFolder();
             if (folder) {
-                if (await folder.queryPermission({ mode: 'readwrite' }) !== 'granted' && await folder.requestPermission({ mode: 'readwrite' }) !== 'granted') throw new Error('Sin permiso para escribir en la carpeta');
+                if (await folder.queryPermission({ mode: 'readwrite' }) !== 'granted' && await folder.requestPermission({ mode: 'readwrite' }) !== 'granted') throw new Error(tr`Sin permiso para escribir en la carpeta`);
                 return folderSink?.root === folder ? folderSink : (folderSink = new FolderSink(folder));
             }
         }
@@ -745,8 +943,10 @@
     const maxArea = it => it.children.reduce((s, c) => s + (c.video ? 0 : area(bestImage(c))), 0);
 
     // ¿Merece la pena una petición extra para buscar una versión más grande?
+    const softFail = new Map();
     function wantsDetail(it, quick, only) {
         if (it.incomplete) return true;
+        if (quick && (it.full || Date.now() - (softFail.get(it.pk) || 0) < 3e5)) return false;
         // Si lo que ya cargó la web es lo mejor posible, no hace falta consultar nada.
         if (quick && it.children.every(c => (only && c.pk !== only) || (c.video ? c.dash : (bestImage(c)?.w || 0) >= Math.max(2000, c.ow || 0)))) return false;
         if (it.reelId || cfg.quality === 'rapida' || (cfg.pace === 'libre' && !quick)) return false;
@@ -756,28 +956,36 @@
         return probe.gains > 0 || probe.tries < 6 || ++probe.seen % 25 === 0;
     }
 
-    async function saveItem(it, path, sink, { quick, pool, dirUser, only } = {}) {          // only: pk del único elemento a guardar
+    const KEYS = { usuario: 'username', colaboradores: 'collaborators', fecha: 'date', texto: 'caption', lugar: 'location', me_gusta: 'likes', comentarios: 'comments', archivos: 'files', archivo: 'file', ancho: 'width', alto: 'height', origen: 'source' };
+    const inLang = o => LANG !== 'en' || !o || typeof o !== 'object' ? o : Array.isArray(o) ? o.map(inLang) : Object.fromEntries(Object.entries(o).map(([k, v]) => [KEYS[k] || k, inLang(v)]));
+
+    async function saveItem(it, path, sink, { quick, pool, dirUser, only, out } = {}) {          // only: pk del único elemento a guardar
         const base = baseName(it, dirUser);
         const present = it.children.length
             ? (await Promise.all(stems(it, base).filter((_, i) => !only || it.children[i].pk === only).map(s => sink.has(path, s)))).every(Boolean)
             : await sink.hasAny(path, base);
-        if (present) { stats.skipped++; return 'present'; }
+        if (present && !quick) {      // un clic siempre entrega el archivo, aunque ya se haya bajado antes
+            stats.skipped++;
+            return 'present';
+        }
 
         if (wantsDetail(it, quick, only)) {
-            const before = maxArea(it), was = it.incomplete;
+            const before = maxArea(it), was = it.incomplete, soft = quick && !was;
+            // Mientras se busca una versión mayor, ya se va bajando la mejor conocida.
+            if (soft) for (const c of it.children) { const i = !c.video && (!only || c.pk === only) && bestImage(c); if (i) fetchBlob(i.url, true).catch(() => { }); }
             try {
-                const better = await detail(it, quick);
+                const better = await detail(it, soft ? 'soft' : quick);
                 it = { ...better, reelId: it.reelId, title: it.title, takenAt: it.takenAt || better.takenAt };
                 if (!was && !quick) { probe.tries++; if (maxArea(it) > before * 1.02) probe.gains++; }
             } catch (e) {
-                if (fatal(e)) throw e;
-                if (was) throw e;
-                ui.log(`Sin detalle de ${it.code || it.pk}: ${e.message}`);
+                if (soft) softFail.set(it.pk, Date.now());          // se guarda la mejor conocida
+                else if (fatal(e) || was) throw e;
+                ui.log(tr`Sin detalle de ${it.code || it.pk}: ${e.message}`);
             }
         }
         const names = stems(it, base), files = [];
         const one = async (c, i) => {
-            if (await sink.has(path, names[i])) return;
+            if (!quick && await sink.has(path, names[i])) return;
             let g;
             try { g = await grab(c); }
             catch (e) {
@@ -790,7 +998,8 @@
             await sink.write(path, names[i], ext, g.blob);
             files.push({ archivo: `${names[i]}.${ext}`, ancho: g.w, alto: g.h, bytes: g.blob.size, origen: g.via });
             stats.files++; stats.bytes += g.blob.size;
-            if ((!c.video || quick) && area(g) > area(stats.best)) stats.best = { w: g.w, h: g.h };
+            out?.push(g);
+            if (!c.video && area(g) > area(stats.best)) stats.best = { w: g.w, h: g.h };
             ui.refresh();
         };
         const results = await Promise.allSettled(it.children.map((c, i) => only && c.pk !== only ? null : (pool || (f => f()))(() => one(c, i))));
@@ -798,7 +1007,7 @@
         if (bad) throw bad.reason;
         if (cfg.info && !only && (sink instanceof FolderSink || (sink instanceof ZipSink && !quick))) {
             const data = { url: it.code ? `https://www.instagram.com/p/${it.code}/` : null, id: it.pk, usuario: it.owner.username, colaboradores: it.coauthors, fecha: new Date(it.takenAt * 1000).toISOString(), texto: it.caption, lugar: it.location, me_gusta: it.likes, comentarios: it.comments, archivos: files.sort((a, b) => a.archivo.localeCompare(b.archivo)) };
-            await sink.write([...path, '_info'], base, 'json', new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+            await sink.write([...path, '_info'], base, 'json', new Blob([JSON.stringify(inLang(data), null, 2)], { type: 'application/json' }));
         }
         return 'saved';
     }
@@ -834,7 +1043,7 @@
 
     /* ───────────── Secciones de un perfil ───────────── */
 
-    const LABEL = { avatar: 'Foto de perfil', stories: 'Historias', destacadas: 'Destacadas', posts: 'Publicaciones', reels: 'Reels', etiquetadas: 'Etiquetadas' };
+    const LABEL = { avatar: tr`Foto de perfil`, stories: tr`Historias`, destacadas: tr`Destacadas`, posts: tr`Publicaciones`, reels: 'Reels', etiquetadas: tr`Etiquetadas` };
 
     // Recorre una lista paginada guardando el punto exacto para poder reanudar.
     async function paged(u, section, sink, page, pathFor) {
@@ -842,24 +1051,24 @@
         let st = GM_getValue(key, {});
         const had = st.cursor && await sink.count([clean(u.username), section]) > 0;
         let cursor = had ? st.cursor : null;
-        if (had) ui.log(`${LABEL[section]}: reanudo donde se quedó`);
+        if (had) ui.log(tr`${LABEL[section]}: reanudo donde se quedó`);
         // base: antes de esta pasada todo lo antiguo ya estaba completo, así que basta con llegar a lo conocido.
         const base = !!(st.complete || st.base), failed = had ? [...(st.failed || [])] : [];
         const seen = new Set();
         if (section === 'posts') stats.items = 0;
         for (let n = 1; ; n++) {
             const { items, next } = await page(cursor);
-            ui.log(`${LABEL[section]}: página ${n}, ${items.length} elementos`);
+            ui.log(tr`${LABEL[section]}: página ${n}, ${items.length} elementos`);
             const r = await saveBatch(items.filter(i => !seen.has(i.pk) && seen.add(i.pk)), pathFor, sink, u.username);
             failed.push(...r.failed.map(i => i.pk));
-            if (base && r.present && !r.saved && !r.failed.length) { ui.log(`${LABEL[section]}: al día, lo anterior ya estaba guardado`); break; }
+            if (base && r.present && !r.saved && !r.failed.length) { ui.log(tr`${LABEL[section]}: al día, lo anterior ya estaba guardado`); break; }
             if (!next || next === cursor) break;
             cursor = next;
             setState(sink, key, { cursor, failed, base });
         }
         stats.failed += failed.length;
         setState(sink, key, { complete: !failed.length });
-        if (failed.length) ui.log(`${LABEL[section]}: ${failed.length} con error; se reintentan en la próxima pasada`);
+        if (failed.length) ui.log(tr`${LABEL[section]}: ${failed.length} con error; se reintentan en la próxima pasada`);
     }
 
     const RUN = {
@@ -868,7 +1077,7 @@
             const p = j.user || {};
             stats.total = p.media_count || 0;
             const url = p.hd_profile_pic_url_info?.url || p.hd_profile_pic_versions?.at(-1)?.url || p.profile_pic_url;
-            if (!url) throw new Error('Sin foto de perfil');
+            if (!url) throw new Error(tr`Sin foto de perfil`);
             const stem = 'perfil_' + clean(new URL(url).pathname.split('/').pop().replace(/\.\w+$/, '')), path = [clean(u.username)];
             if (await sink.has(path, stem)) { stats.skipped++; return; }
             const blob = await fetchBlob(url);
@@ -877,13 +1086,13 @@
         },
         async stories(u, sink) {
             const items = await getStories(u);
-            ui.log(`Historias: ${items.length} activas`);
+            ui.log(tr`Historias: ${items.length} activas`);
             const r = await saveBatch(items, () => [clean(u.username), 'stories'], sink, u.username);
             stats.failed += r.failed.length;
         },
         async destacadas(u, sink) {
             const tray = (await call({ url: `/api/v1/highlights/${u.id}/highlights_tray/` })).tray || [];
-            ui.log(`Destacadas: ${tray.length} grupos`);
+            ui.log(tr`Destacadas: ${tray.length} grupos`);
             const titles = new Map(tray.map(t => [String(t.id).replace('highlight:', ''), t.title]));
             const ids = [...titles.keys()];
             for (let i = 0; i < ids.length; i += 4) {
@@ -932,15 +1141,15 @@
             while (still < 6 || queue.length) {
                 const batch = queue.splice(0).map(pk => catalog.get(pk)).filter(Boolean);
                 if (batch.length) {
-                    ui.log(`Capturados ${batch.length} elementos de la página`);
+                    ui.log(tr`Capturados ${batch.length} elementos de la página`);
                     const r = await saveBatch(batch, it => cfg.sections[it.clip ? 'reels' : 'posts'] ? placeFor(it, name) : null, sink, name);
                     stats.failed += r.failed.length;
                     if (onDone(r)) return;
                 }
-                if (pageBlocked > began) block('Instagram avisó a la web de demasiadas peticiones. Paro 3 horas; al volver sigue con lo que falte.', 3);
-                if (profileHere() !== name) throw new Error('Saliste del perfil: vuelve a él y pulsa descargar para seguir');
+                if (pageBlocked > began) block(tr`Instagram avisó a la web de demasiadas peticiones. Paro 3 horas; al volver sigue con lo que falte.`, 3);
+                if (profileHere() !== name) throw new Error(tr`Saliste del perfil: vuelve a él y pulsa descargar para seguir`);
                 window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
-                await sleep(rand(SCROLL_GAP), 'Desplazando la página');
+                await sleep(rand(SCROLL_GAP), tr`Desplazando la página`);
                 const now = document.documentElement.scrollHeight;
                 still = now === height && !queue.length ? still + 1 : 0;
                 height = now;
@@ -962,22 +1171,22 @@
     async function free(u, sink) {
         const key = `st:${sink.key}:${u.id}:libre`, was = !!GM_getValue(key, {}).complete, seen = new Set(), before = stats.failed;
         stats.items = 0;
-        for (const [tab, on, label] of [['', cfg.sections.posts, 'Publicaciones'], ['reels/', cfg.sections.reels, 'Reels']]) {
+        for (const [tab, on, label] of [['', cfg.sections.posts, tr`Publicaciones`], ['reels/', cfg.sections.reels, 'Reels']]) {
             if (!on) continue;
             ui.section(`@${u.username} · ${label}`);
-            if (!await openTab(u.username, tab)) { ui.log(`${label}: no hay pestaña en este perfil`); continue; }
+            if (!await openTab(u.username, tab)) { ui.log(tr`${label}: no hay pestaña en este perfil`); continue; }
             window.scrollTo(0, 0);
             // Si la última pasada acabó entera, basta con llegar a un tramo ya guardado.
             await scrollTab(u, sink, seen, r => { if (r.saved || r.failed.length) setState(sink, key, {}); return was && r.present >= 8 && !r.saved && !r.failed.length; });
         }
         const short = !was && stats.total && cfg.sections.posts && cfg.sections.reels && seen.size < stats.total * 0.95;
-        if (short) throw new Error(`Instagram mostró ${seen.size} de ${stats.total} publicaciones. Recarga la página y pulsa otra vez para completar.`);
+        if (short) throw new Error(tr`Instagram mostró ${seen.size} de ${stats.total} publicaciones. Recarga la página y pulsa otra vez para completar.`);
         if (stats.failed === before) setState(sink, key, { complete: true });
     }
 
     async function runJob(names) {
         if (job.running) return;
-        if (blockLeft()) { ui.status(`En reposo por seguridad: faltan ${clock(blockLeft())}`, 'err'); return; }
+        if (blockLeft()) { ui.status(tr`En reposo por seguridad: faltan ${clock(blockLeft())}`, 'err'); return; }
         let sink;
         try { sink = await getSink('perfil'); } catch (e) { if (e.name !== 'AbortError') ui.status(e.message, 'err'); return; }
         const zip = sink instanceof ZipSink ? sink : null;
@@ -986,13 +1195,13 @@
             Object.assign(job, { running: true, paused: false, stop: false });
             Object.assign(stats, { files: 0, bytes: 0, skipped: 0, failed: 0, best: null, items: 0, total: 0 });
             ui.refresh();
-            let end = ['Terminado', 'ok'], problems = 0;
+            let end = [tr`Terminado`, 'ok'], problems = 0;
             try {
                 for (const name of names) {
                     probe = { tries: 0, gains: 0, seen: 0 };
                     stats.items = stats.total = 0;
                     ui.log(`── @${name} ──`);
-                    if (cfg.pace === 'libre' && profileHere() !== name) throw new Error(`Abre el perfil de @${name} y pulsa descargar ahí`);
+                    if (cfg.pace === 'libre' && profileHere() !== name) throw new Error(tr`Abre el perfil de @${name} y pulsa descargar ahí`);
                     let u;
                     try { u = await resolveUser(name); } catch (e) { if (fatal(e)) throw e; problems++; ui.log('✗ ' + e.message); continue; }
                     if (zip && !cfg.onlyNew) for (const k of GM_listValues()) if (k.startsWith(`st:zip:${u.id}:`)) GM_setValue(k, {});
@@ -1007,11 +1216,11 @@
                     }
                     } finally { await zip?.finish(clean(u.username)); }      // también al detener o fallar: lo bajado no se pierde
                 }
-                if (zip && !zip.saved) end = ['No hay nada nuevo que bajar. Para bajarlo todo otra vez, desmarca «Solo lo nuevo».', 'ok'];
-                else if (zip) end = [`Terminado: ${zip.saved} ZIP en Descargas o donde lo hayas guardado`, 'ok'];
-                if (problems || stats.failed) end = [`Terminado con ${problems + stats.failed} errores (mira el registro)`, 'err'];
+                if (zip && !zip.saved) end = [tr`No hay nada nuevo que bajar. Para bajarlo todo otra vez, desmarca «Solo lo nuevo».`, 'ok'];
+                else if (zip) end = [tr`Terminado: ${zip.saved} ZIP en Descargas o donde lo hayas guardado`, 'ok'];
+                if (problems || stats.failed) end = [tr`Terminado con ${problems + stats.failed} errores (mira el registro)`, 'err'];
             } catch (e) {
-                end = e instanceof Stop ? [zip?.saved ? 'Detenido. Lo bajado hasta aquí está en el ZIP; al volver a iniciar sigue con lo que falta.' : 'Detenido. Al volver a iniciar sigue donde estaba.', ''] : [e.message, 'err'];
+                end = e instanceof Stop ? [zip?.saved ? tr`Detenido. Lo bajado hasta aquí está en el ZIP; al volver a iniciar sigue con lo que falta.` : tr`Detenido. Al volver a iniciar sigue donde estaba.`, ''] : [e.message, 'err'];
                 ui.log(end[0]);
             } finally {
                 Object.assign(job, { running: false, paused: false, stop: false });
@@ -1021,7 +1230,7 @@
             }
         };
         // Un solo trabajo a la vez aunque haya varias pestañas de Instagram.
-        if (navigator.locks) await navigator.locks.request('ig-archivo', { ifAvailable: true }, l => l ? go() : ui.status('Ya hay una descarga en otra pestaña', 'err'));
+        if (navigator.locks) await navigator.locks.request('ig-archivo', { ifAvailable: true }, l => l ? go() : ui.status(tr`Ya hay una descarga en otra pestaña`, 'err'));
         else await go();
     }
 
@@ -1034,22 +1243,19 @@
         return p.length && !RESERVED.test(p[0]) && !/^(p|reel)$/.test(p[1] || '') ? p[0].toLowerCase() : null;
     }
 
+    // Cada clic es independiente: se pueden lanzar varios a la vez.
     async function quick(fn, label, kind = 'uno', zipName) {
         ui.toast(`${label}…`);
-        let done = false;
-        const before = stats.files, best = stats.best;
-        stats.best = null;
+        const out = [];
         try {
             const sink = await getSink(kind, zipName);
-            const skipped = await fn(sink);
-            const n = stats.files - before;
+            await fn(sink, out);
+            const n = out.length, best = out.reduce((a, b) => area(b) > area(a) ? b : a, null);
             if (sink instanceof ZipSink && n) sink.flush(sink.entries[0].id.split('/')[0]);
-            done = n > 0 || skipped;
-            ui.toast(n ? `Guardado: ${n} archivo${n > 1 ? 's' : ''}${stats.best ? ` · hasta ${stats.best.w}×${stats.best.h}` : ''}` : skipped ? 'Ya lo tenías guardado' : 'No había nada que guardar', 'ok');
+            ui.toast(n ? tr`Guardado: ${n} archivo${n > 1 ? 's' : ''}${best ? tr` · hasta ${best.w}×${best.h}` : ''}` : tr`No había nada que guardar`, 'ok');
         } catch (e) { ui.toast(e.message, 'err'); }
-        if (area(best) > area(stats.best)) stats.best = best;
         ui.refresh();
-        return done;
+        return out.length > 0;
     }
 
     /* Qué publicación es y qué foto o vídeo se está viendo */
@@ -1115,18 +1321,18 @@
     }
 
     // root: publicación en pantalla. Si se da, guarda solo lo que se está viendo.
-    const quickPost = (code, root) => quick(async sink => {
-        if (!code) throw new Error('No reconozco esta publicación');
+    const quickPost = (code, root) => quick(async (sink, out) => {
+        if (!code) throw new Error(tr`No reconozco esta publicación`);
         const el = root && visibleMedia(root), known = [...catalog.values()].find(i => i.code === code);
         const early = known && root ? currentChild(known, root) : null;            // antes de esperar, por si pasas de foto
         const it = await lookup(code);
         const only = root ? early || (el && currentChild(it, root)) : null;
-        if (root && !only) throw new Error('No pude saber cuál estás viendo. Usa «Descargar todo»');
+        if (root && !only) throw new Error(tr`No pude saber cuál estás viendo. Usa «Descargar todo»`);
         const user = it.owner.username.toLowerCase() || 'desconocido';
-        return await saveItem(it, placeFor(it, user), sink, { quick: true, dirUser: user, only }) === 'present';
-    }, 'Descargando', root ? 'uno' : 'varios', code);
+        await saveItem(it, placeFor(it, user), sink, { quick: true, dirUser: user, only, out });
+    }, tr`Descargando`, root ? 'uno' : 'varios', code);
 
-    const quickStory = all => quick(async sink => {
+    const quickStory = all => quick(async (sink, out) => {
         const p = location.pathname.split('/').filter(Boolean);
         const root = [...document.querySelectorAll('section')].filter(x => visibleMedia(x)).pop() || document.body;
         const el = visibleMedia(root), names = el ? filesOf(el) : [];
@@ -1142,56 +1348,97 @@
             const known = p[2] && catalog.get(p[2]);
             items = !all && known && !known.incomplete ? [known] : pick(await getStories(await resolveUser(p[1], true), true));
         }
-        if (!items.length) throw new Error(all ? 'No hay historias' : 'No pude saber cuál estás viendo. Usa «Descargar todas»');
-        let present = false;
+        if (!items.length) throw new Error(all ? tr`No hay historias` : tr`No pude saber cuál estás viendo. Usa «Descargar todas»`);
         for (const it of items) {
             const user = (it.owner.username || p[1]).toLowerCase();
-            if (await saveItem(it, placeFor({ ...it, reelId: it.reelId || 'story' }, user), sink, { quick: true, dirUser: user }) === 'present') present = true;
+            await saveItem(it, placeFor({ ...it, reelId: it.reelId || 'story' }, user), sink, { quick: true, dirUser: user, out });
         }
-        return present;
-    }, 'Descargando historia', all ? 'varios' : 'uno', 'historias');
+    }, tr`Descargando historia`, all ? 'varios' : 'uno', LANG === 'en' ? 'stories' : 'historias');
 
     /* ───────────── Repetir historias ───────────── */
 
+    // Se deja a Instagram en pausa, para que su contador no corra, y el vídeo lo reproduce el script en bucle.
+    // Si Instagram no admite eso, el vídeo se rebobina justo antes de acabar: así nunca llega al final ni salta de cuenta.
     function storyLoop() {
         const PAUSE = /^(pause|pausar|pausa|pausieren|mettre en pause|пауза|приостановить|一時停止|暂停|暫停|일시정지)/i;
         const PLAY = /^(play|reproducir|reproduzir|riproduci|wiedergeben|abspielen|lire|lecture|воспроизвести|再生|播放|재생)/i;
         const PREV = /^(previous|anterior|precedente|précédent|zurück|назад|前へ|上一|이전)/i;
-        const button = re => { for (const g of document.querySelectorAll('section svg[aria-label], section [role="button"][aria-label], section button[aria-label]')) if (re.test(g.getAttribute('aria-label')) && g.getClientRects().length) return g.closest('button, [role="button"]') || g; return null; };
+        const button = re => { for (const g of document.querySelectorAll('svg[aria-label], [role="button"][aria-label], button[aria-label]')) if (re.test(g.getAttribute('aria-label')) && g.getClientRects().length) return g.closest('button, [role="button"]') || g; return null; };
         const press = el => el.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
-        const idOf = () => { const p = location.pathname.split('/').filter(Boolean); return p[0] === 'stories' && p[1] !== 'highlights' && p[2] ? p.join('/') : null; };
-        let touched = 0, here = null, since = 0, tries = 0, paused = false, looped = new Set();
+        const path = () => location.pathname.split('/').filter(Boolean);
+        const active = () => cfg.storyLoop && location.pathname.startsWith('/stories/');
+        const typing = () => { const a = document.activeElement; return !!a && (a.isContentEditable || /^(TEXTAREA|INPUT)$/.test(a.tagName)); };
+        const play = v => { const p = v.play(); p?.catch?.(() => { }); };
+        const watched = new WeakSet(), looped = new Set();
+        let cur = null, curId = null, curUser = null, video = null, since = 0, touched = 0, tries = 0;
+        let held = false, heldAt = 0, fails = 0, noHold = false, userPaused = false, free = false;
+
         // Solo cuenta como «pasar» lo que haces tú, no los botones del script.
         for (const t of ['pointerdown', 'keydown', 'wheel', 'touchstart']) document.addEventListener(t, e => {
             if (e.isTrusted && !e.composedPath().some(n => n.id === 'ig-archivo')) touched = Date.now();
         }, { capture: true, passive: true });
+        // Mientras Instagram está retenido, su botón de reproducir maneja el vídeo directamente.
+        document.addEventListener('click', e => {
+            if (!e.isTrusted || !held || !active()) return;
+            const b = button(PLAY);
+            if (!b || !b.contains(e.target)) return;
+            if (!video) { free = true; held = false; return; }                     // foto: la dejas seguir
+            e.preventDefault(); e.stopImmediatePropagation();
+            userPaused = !video.paused;
+            if (userPaused) video.pause(); else play(video);
+        }, true);
+
+        const rewind = v => { const d = v.duration; if (v === video && active() && d > 0 && isFinite(d) && v.currentTime > d - Math.min(0.35, d * 0.2)) v.currentTime = 0; };
+        function watch(v) {
+            if (!v.loop) { v.loop = true; looped.add(v); }
+            if (watched.has(v)) return;
+            watched.add(v);
+            v.addEventListener('timeupdate', () => rewind(v));
+        }
+        const frame = () => { if (video && active()) { rewind(video); requestAnimationFrame(frame); } else ticking = false; };
+        let ticking = false;
 
         function back() {
             const b = button(PREV);
             if (b) press(b);
             else document.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft', code: 'ArrowLeft', keyCode: 37, which: 37, bubbles: true, cancelable: true }));
         }
+        function resume() { if (held) { held = false; const b = button(PLAY); if (b) press(b); } }
         function release() {
             for (const v of looped) v.loop = false;
             looped.clear();
-            if (paused) { paused = false; const b = button(PLAY); if (b) press(b); }
-            here = null;
+            if (location.pathname.startsWith('/stories/')) resume();
+            held = false; cur = curId = curUser = video = null;
         }
         setInterval(() => {
-            if (!cfg.storyLoop || !location.pathname.startsWith('/stories/')) { if (here || looped.size || paused) release(); return; }
-            const root = [...document.querySelectorAll('section')].filter(x => visibleMedia(x)).pop();
-            const el = root && visibleMedia(root), id = idOf(), now = Date.now();
-            if (id !== here) {
-                // Cambió sola: se vuelve a la que estabas viendo. Con tope, para no pelear con la página.
-                if (id && here && now - touched > 1200 && tries < 3) { tries++; paused = false; back(); return; }
-                here = id; tries = 0; since = now;
-            } else if (now - since > 8000) tries = 0;
+            if (!active()) { if (cur || held) release(); return; }
+            const p = path(), id = p[1] !== 'highlights' && p[2] ? p[2] : null, now = Date.now();
+            const root = [...document.querySelectorAll('section')].filter(x => visibleMedia(x)).pop() || document.body;
+            const el = visibleMedia(root);
             if (!el) return;
-            if (el.tagName === 'VIDEO') {
-                if (paused) { paused = false; const b = button(PLAY); if (b) press(b); }      // la pausa era solo para la foto
-                if (!el.loop) { el.loop = true; looped.add(el); } }
-            else if (!paused && now - since > 700 && el.complete !== false) { const b = button(PAUSE); if (b) { press(b); paused = true; } }
-        }, 200);
+            const sig = id || p[2] + ' ' + (filesOf(el)[0] || el.currentSrc || el.src);
+            if (sig !== cur) {
+                // Último recurso: pasó sola a otra del mismo usuario. Si ya cambió de cuenta no se toca, para no acabar en cualquier parte.
+                if (id && curId && p[1] === curUser && !free && now - touched > 1200 && tries < 3) { tries++; held = false; back(); return; }
+                cur = sig; curId = id; curUser = p[1]; since = now; tries = fails = 0; userPaused = free = false;
+                resume();
+                video = null;
+            } else if (now - since > 8000) tries = 0;
+            const isVideo = el.tagName === 'VIDEO';
+            if (isVideo) {
+                video = el; watch(el);
+                if (!ticking) { ticking = true; requestAnimationFrame(frame); }
+            }
+            if (free || userPaused) return;
+            if (!held) {
+                const ready = isVideo ? el.readyState >= 2 && !el.paused : el.complete !== false;
+                if (ready && now - since > 500 && fails < 2 && !(isVideo && noHold)) { const b = button(PAUSE); if (b) { press(b); held = true; heldAt = now; } }
+            } else if (now - heldAt > 600 && button(PAUSE)) {                         // Instagram volvió a su propio ritmo
+                held = false;
+                if (++fails >= 2 && isVideo) noHold = true;
+            }
+            if (isVideo && held && el.paused && !document.hidden && !typing()) play(el);
+        }, 150);
     }
 
     /* ───────────── Interfaz ───────────── */
@@ -1263,7 +1510,7 @@ pre{margin:8px 0 0;max-height:150px;overflow:auto;font:12px/1.5 ui-monospace,Con
 button{all:unset;box-sizing:border-box;cursor:pointer;width:36px;height:36px;display:grid;place-items:center;border-radius:8px}
 button:hover{opacity:.6}
 button:focus-visible{outline:2px solid currentColor}
-button.busy{opacity:.35;pointer-events:none}
+button.busy{opacity:.35}
 button.done{color:#2fae88}
 svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}`;
     const ICON = {
@@ -1300,7 +1547,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
         host.id = 'ig-archivo';
         root.append(h('style', { textContent: CSS }));    // en Firefox los scripts no pueden usar adoptedStyleSheets
 
-        const users = h('input', { className: 'in', id: 'u', placeholder: 'usuario, otro_usuario', autocomplete: 'off', spellcheck: false });
+        const users = h('input', { className: 'in', id: 'u', placeholder: tr`usuario, otro_usuario`, autocomplete: 'off', spellcheck: false });
         let typed = false;
         users.oninput = () => { typed = !!users.value.trim(); };
         const checks = h('div', { className: 'checks' }, ...Object.keys(LABEL).map(k => {
@@ -1313,28 +1560,28 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
             s.onchange = () => { cfg[key] = s.value; saveCfg(); refresh(); };
             return h('div', {}, h('label', { className: 'lab', htmlFor: s.id, textContent: label }), s);
         };
-        const paceSel = select('pace', 'Modo', [['libre', 'Libre, sin topes'], ['directo', 'Directo, sin topes'], ['seguro', 'Directo, con topes']]);
-        const qualSel = select('quality', 'Calidad de foto', [['auto', 'Automática'], ['max', 'Revisar cada una'], ['rapida', 'Rápida']]);
-        const codecSel = select('codec', 'Vídeo', [['calidad', 'Máxima resolución'], ['compatible', 'Compatible (H.264)']]);
+        const paceSel = select('pace', tr`Modo`, [['libre', tr`Libre, sin topes`], ['directo', tr`Directo, sin topes`], ['seguro', tr`Directo, con topes`]]);
+        const qualSel = select('quality', tr`Calidad de foto`, [['auto', tr`Automática`], ['max', tr`Revisar cada una`], ['rapida', tr`Rápida`]]);
+        const codecSel = select('codec', tr`Vídeo`, [['calidad', tr`Máxima resolución`], ['compatible', tr`Compatible (H.264)`]]);
         const info = h('input', { type: 'checkbox', checked: cfg.info });
         info.onchange = () => { cfg.info = info.checked; saveCfg(); };
         const hint = h('div', { className: 'note' });
 
         const newBox = h('input', { type: 'checkbox', checked: cfg.onlyNew });
         newBox.onchange = () => { cfg.onlyNew = newBox.checked; saveCfg(); };
-        const newLine = h('label', { className: 'line' }, newBox, 'Solo lo nuevo desde la última vez');
-        const destSel = select('dest', 'Guardar como', [['zip', 'Archivo ZIP'], ['carpeta', 'Carpeta que elijas']]);
-        const again = h('button', { className: 'b', textContent: 'Volver a guardar el último ZIP', onclick: () => lastZip && saveFile(lastZip.blob, lastZip.name) });
+        const newLine = h('label', { className: 'line' }, newBox, tr`Solo lo nuevo desde la última vez`);
+        const destSel = select('dest', tr`Guardar como`, [['zip', tr`Archivo ZIP`], ['carpeta', tr`Carpeta que elijas`]]);
+        const again = h('button', { className: 'b', textContent: tr`Volver a guardar el último ZIP`, onclick: () => lastZip && saveFile(lastZip.blob, lastZip.name) });
         const folderName = h('span', { className: 'grow' });
-        const folderBtn = h('button', { className: 'b', textContent: 'Elegir carpeta', onclick: () => pickFolder().catch(e => { if (e.name !== 'AbortError') status(e.message, 'err'); }) });
+        const folderBtn = h('button', { className: 'b', textContent: tr`Elegir carpeta`, onclick: () => pickFolder().catch(e => { if (e.name !== 'AbortError') status(e.message, 'err'); }) });
         const here = h('button', { className: 'b main' });
-        const start = h('button', { className: 'b main', textContent: 'Descargar perfil' });
+        const start = h('button', { className: 'b main', textContent: tr`Descargar perfil` });
         const pause = h('button', { className: 'b', onclick: () => { job.paused = !job.paused; refresh(); } });
-        const stop = h('button', { className: 'b', textContent: 'Detener', onclick: () => { job.stop = true; status('Deteniendo al acabar los archivos en curso…'); } });
+        const stop = h('button', { className: 'b', textContent: tr`Detener`, onclick: () => { job.stop = true; status(tr`Deteniendo al acabar los archivos en curso…`); } });
         const sectionEl = h('div', { className: 'note' }), statusEl = h('div', { role: 'status' });
         const fill = h('i'), bar = h('div', { className: 'bar' }, fill);
         const num = l => { const b = h('b', { textContent: '0' }); return [b, h('div', {}, b, h('span', { textContent: l }))]; };
-        const [nFiles, dFiles] = num('archivos'), [nSize, dSize] = num('descargado'), [nBest, dBest] = num('foto mayor');
+        const [nFiles, dFiles] = num(tr`archivos`), [nSize, dSize] = num(tr`descargado`), [nBest, dBest] = num(tr`foto mayor`);
         const nums = h('div', { className: 'nums' }, dFiles, dSize, dBest);
         const reqs = h('div', { className: 'note' });
         const logEl = h('pre');
@@ -1342,56 +1589,59 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
         menuBox.onchange = () => { cfg.menu = menuBox.checked; saveCfg(); };
         const loopBox = h('input', { type: 'checkbox', checked: cfg.storyLoop });
         loopBox.onchange = () => { cfg.storyLoop = loopBox.checked; saveCfg(); };
-        const homeSel = select('home', 'Al entrar en Instagram, abrir', [['feed', 'El feed (normal)'], ['perfil', 'Mi perfil'], ['reels', 'Reels'], ['guardados', 'Mis guardados'], ['otra', 'Otra cuenta']]);
+        const homeSel = select('home', tr`Al entrar en Instagram, abrir`, [['feed', tr`El feed (normal)`], ['perfil', tr`Mi perfil`], ['reels', 'Reels'], ['guardados', tr`Mis guardados`], ['otra', tr`Otra cuenta`]]);
         const homeUser = h('input', { className: 'in', id: 'hu', autocomplete: 'off', spellcheck: false });
         const homeLab = h('label', { className: 'lab', htmlFor: 'hu' }), homeRow = h('div', {}, homeLab, homeUser);
         homeUser.onchange = () => {
             const v = homeUser.value.trim().replace(/^@/, '').toLowerCase();
-            if (v && !/^[a-z0-9._]{1,30}$/.test(v)) return status('Ese usuario no es válido', 'err');
+            if (v && !/^[a-z0-9._]{1,30}$/.test(v)) return status(tr`Ese usuario no es válido`, 'err');
             if (cfg.home === 'otra') { cfg.homeOther = v; saveCfg(); } else if (myId()) GM_setValue('me:' + myId(), v);
         };
-        const settings = h('div', { className: 'view' }, homeSel, homeRow,
-            select('multi', 'Post con varias fotos', [['zip', 'Un solo ZIP'], ['sueltos', 'Archivos sueltos']]),
-            select('zipMB', 'Tamaño máximo de cada ZIP', [['500', '500 MB (recomendado)'], ['1000', '1 GB'], ['2000', '2 GB (usa mucha memoria)']]),
+        const langSel = select('lang', 'Idioma / Language', [['es', 'Español'], ['en', 'English']]), langBox = langSel.querySelector('select');
+        langBox.value = LANG;
+        langBox.onchange = () => { GM_setValue('lang', langBox.value); location.reload(); };
+        const settings = h('div', { className: 'view' }, langSel, homeSel, homeRow,
+            select('multi', tr`Post con varias fotos`, [['zip', tr`Un solo ZIP`], ['sueltos', tr`Archivos sueltos`]]),
+            select('zipMB', tr`Tamaño máximo de cada ZIP`, [['500', tr`500 MB (recomendado)`], ['1000', '1 GB'], ['2000', tr`2 GB (usa mucha memoria)`]]),
             codecSel,
-            h('label', { className: 'line' }, loopBox, 'Repetir cada historia hasta que yo pase'),
-            h('label', { className: 'line' }, menuBox, 'Menú de descarga con clic derecho'),
-            h('label', { className: 'line' }, info, 'Perfiles: guardar texto y datos (.json)'));
+            h('label', { className: 'line' }, loopBox, tr`Repetir cada historia hasta que yo pase`),
+            h('label', { className: 'line' }, menuBox, tr`Menú de descarga con clic derecho`),
+            h('label', { className: 'line' }, info, tr`Perfiles: guardar texto y datos (.json)`));
         const profile = h('div', { className: 'view' },
             h('div', { className: 'row' }, here),
-            h('div', {}, h('label', { className: 'lab', htmlFor: 'u', textContent: 'Usuario' }), users),
+            h('div', {}, h('label', { className: 'lab', htmlFor: 'u', textContent: tr`Usuario` }), users),
             checks,
             canFolder() ? h('div', {}, destSel) : null,
             h('div', { className: 'row' }, folderName, canFolder() ? folderBtn : null),
             newLine,
             h('div', { className: 'row' }, start, pause, stop),
             sectionEl, statusEl, bar, nums, h('div', { className: 'row' }, again),
-            h('details', {}, h('summary', { textContent: 'Modo y calidad' }), h('div', { className: 'view', style: 'margin-top:10px' }, h('div', { className: 'two' }, paceSel, qualSel), hint, reqs)),
-            h('details', {}, h('summary', { textContent: 'Registro' }), logEl));
+            h('details', {}, h('summary', { textContent: tr`Modo y calidad` }), h('div', { className: 'view', style: 'margin-top:10px' }, h('div', { className: 'two' }, paceSel, qualSel), hint, reqs)),
+            h('details', {}, h('summary', { textContent: tr`Registro` }), logEl));
         const title = h('h2');
-        const close = h('button', { className: 'gear', title: 'Cerrar', onclick: () => { panel.hidden = true; refresh(); } }, icon(ICON.back));
-        close.setAttribute('aria-label', 'Cerrar');
+        const close = h('button', { className: 'gear', title: tr`Cerrar`, onclick: () => { panel.hidden = true; refresh(); } }, icon(ICON.back));
+        close.setAttribute('aria-label', tr`Cerrar`);
         const panel = h('div', { className: 'panel', hidden: true }, h('div', { className: 'head' }, logo(), title, close), profile, settings,
             h('div', { className: 'note', textContent: 'IG Archivo ' + VERSION }));
         const show = v => {                              // v: 'perfil' o 'ajustes'; pulsar otra vez lo cierra
             const same = !panel.hidden && panel.dataset.view === v;
             panel.dataset.view = v; panel.hidden = same;
             profile.hidden = v !== 'perfil'; settings.hidden = v !== 'ajustes';
-            title.textContent = v === 'perfil' ? 'Descargar perfil' : 'Ajustes';
+            title.textContent = v === 'perfil' ? tr`Descargar perfil` : tr`Ajustes`;
             refresh();
         };
-        const fabText = h('span', { textContent: 'Descargar perfil' });
-        const fab = h('button', { className: 'fab', title: 'IG Archivo: descargar perfil', onclick: () => show('perfil') }, logo(), fabText);
-        fab.setAttribute('aria-label', 'Abrir IG Archivo, descargar perfil');
-        const gear = h('button', { className: 'fab2', title: 'IG Archivo: ajustes', onclick: () => show('ajustes') }, icon(ICON.gear));
-        gear.setAttribute('aria-label', 'Ajustes');
+        const fabText = h('span', { textContent: tr`Descargar perfil` });
+        const fab = h('button', { className: 'fab', title: tr`IG Archivo: descargar perfil`, onclick: () => show('perfil') }, logo(), fabText);
+        fab.setAttribute('aria-label', tr`Abrir IG Archivo, descargar perfil`);
+        const gear = h('button', { className: 'fab2', title: tr`IG Archivo: ajustes`, onclick: () => show('ajustes') }, icon(ICON.gear));
+        gear.setAttribute('aria-label', tr`Ajustes`);
         const fabs = h('div', { className: 'fabs' }, gear, fab);
-        const hov = h('button', { className: 'hov', title: 'Descargar en máxima calidad', hidden: true }, icon());
-        hov.setAttribute('aria-label', 'Descargar en máxima calidad');
+        const hov = h('button', { className: 'hov', title: tr`Descargar en máxima calidad`, hidden: true }, icon());
+        hov.setAttribute('aria-label', tr`Descargar en máxima calidad`);
         const toastEl = h('div', { className: 'toast', hidden: true, role: 'status' });
         const dockBtn = (d, label, fn) => { const b = h('button', { className: 'hov', title: label, onclick: fn }, icon(d)); b.setAttribute('aria-label', label); return b; };
-        const dockAll = dockBtn(ICON.all, 'Descargar todas las historias', () => quickStory(true));
-        const dock = h('div', { className: 'dock', hidden: true }, dockAll, dockBtn(ICON.one, 'Descargar lo que estoy viendo', () => location.pathname.startsWith('/stories/') ? quickStory() : quickPost(codeIn(location.pathname))));
+        const dockAll = dockBtn(ICON.all, tr`Descargar todas las historias`, () => quickStory(true));
+        const dock = h('div', { className: 'dock', hidden: true }, dockAll, dockBtn(ICON.one, tr`Descargar lo que estoy viendo`, () => location.pathname.startsWith('/stories/') ? quickStory() : quickPost(codeIn(location.pathname))));
         const menu = h('div', { className: 'menu', hidden: true, role: 'menu' });
         root.append(panel, fabs, hov, dock, menu, toastEl);
         const other = document.getElementById('ig-archivo');
@@ -1401,29 +1651,29 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 
         start.onclick = () => {
             const names = [...new Set(users.value.split(/[\s,;]+/).map(s => s.replace(/^https?:\/\/(www\.)?instagram\.com\//, '').replace(/^@/, '').split(/[/?]/)[0].toLowerCase()).filter(s => /^[a-z0-9._]{1,30}$/.test(s)))];
-            if (!names.length) return status('Escribe un usuario o abre un perfil', 'err');
-            if (cfg.pace === 'libre' && names.length > 1) return status('El modo libre va perfil por perfil', 'err');
+            if (!names.length) return status(tr`Escribe un usuario o abre un perfil`, 'err');
+            if (cfg.pace === 'libre' && names.length > 1) return status(tr`El modo libre va perfil por perfil`, 'err');
             runJob(names);
         };
 
         const lines = [];
         function status(t, cls = '') { if (t == null) return; statusEl.textContent = t; statusEl.className = cls; }
         const HINT = {
-            libre: 'Como las apps modificadas: guarda lo que Instagram ya carga al desplazarse. Abre el perfil y deja la pestaña a la vista.',
-            directo: 'Consulta el perfil sin desplazar. Más rápido y admite varios perfiles, pero es lo que más puede marcar la cuenta.',
-            seguro: 'Consulta el perfil con pausas largas y topes por hora y día.'
+            libre: tr`Como las apps modificadas: guarda lo que Instagram ya carga al desplazarse. Abre el perfil y deja la pestaña a la vista.`,
+            directo: tr`Consulta el perfil sin desplazar. Más rápido y admite varios perfiles, pero es lo que más puede marcar la cuenta.`,
+            seguro: tr`Consulta el perfil con pausas largas y topes por hora y día.`
         };
         function refresh() {
             if (!typed && document.activeElement !== host) users.value = profileHere() || '';
             if (myId() && !myName()) for (const [n, id] of userIds) if (id === myId()) { GM_setValue('me:' + id, n); break; }
             homeRow.hidden = !['perfil', 'guardados', 'otra'].includes(cfg.home);
-            homeLab.textContent = cfg.home === 'otra' ? 'Usuario de esa cuenta' : 'Tu usuario';
+            homeLab.textContent = cfg.home === 'otra' ? tr`Usuario de esa cuenta` : tr`Tu usuario`;
             if (root.activeElement !== homeUser) homeUser.value = cfg.home === 'otra' ? cfg.homeOther : myName();
             dock.hidden = !/^\/(stories\/.|reels\/[\w-]{8,})/.test(location.pathname);
             dockAll.hidden = !location.pathname.startsWith('/stories/');
             const code = codeIn(location.pathname), story = location.pathname.startsWith('/stories/');
             here.parentNode.hidden = !(code || story);
-            here.textContent = story ? 'Descargar esta historia' : 'Descargar esta publicación';
+            here.textContent = story ? tr`Descargar esta historia` : tr`Descargar esta publicación`;
             here.onclick = () => story ? quickStory() : quickPost(code);
             hint.textContent = HINT[cfg.pace];
             const dir = toFolder();
@@ -1431,16 +1681,16 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
             newLine.hidden = dir; again.parentNode.hidden = !lastZip;
             destSel.querySelector('select').value = dir ? 'carpeta' : 'zip';
             const z = job.running && job.zip;
-            folderName.textContent = z ? `En el ZIP: ${mb(z.bytes)}${z.saved ? ` · ${z.saved} ya entregados` : ''}` : dir ? (folder ? `Carpeta: ${folder.name}` : 'Elige una carpeta') : canFolder() ? 'Un ZIP con todo el perfil' : 'Un ZIP con todo el perfil (este navegador no deja elegir carpeta)';
+            folderName.textContent = z ? tr`En el ZIP: ${mb(z.bytes)}${z.saved ? tr` · ${z.saved} ya entregados` : ''}` : dir ? (folder ? tr`Carpeta: ${folder.name}` : tr`Elige una carpeta`) : canFolder() ? tr`Un ZIP con todo el perfil` : tr`Un ZIP con todo el perfil (este navegador no deja elegir carpeta)`;
             start.hidden = job.running; pause.hidden = stop.hidden = !job.running;
-            pause.textContent = job.paused ? 'Continuar' : 'Pausar';
+            pause.textContent = job.paused ? tr`Continuar` : tr`Pausar`;
             fab.classList.toggle('on', job.running);
             nFiles.textContent = stats.files; nSize.textContent = mb(stats.bytes); nBest.textContent = stats.best ? `${stats.best.w}×${stats.best.h}` : '–';
             bar.hidden = !job.running || !stats.total;
             fill.style.width = stats.total ? Math.min(100, stats.items / stats.total * 100) + '%' : 0;
             const p = paceNow();
-            reqs.textContent = `Consultas extra con tu cuenta: ${recent(36e5)}${p.hour < Infinity ? '/' + p.hour : ''} esta hora · ${recent(864e5)}${p.day < Infinity ? '/' + p.day : ''} hoy` + (stats.skipped ? ` · ${stats.skipped} ya guardadas` : '');
-            if (!job.running && blockLeft() && !statusEl.textContent) status(`En reposo por seguridad: faltan ${clock(blockLeft())}`, 'err');
+            reqs.textContent = tr`Consultas extra con tu cuenta: ${recent(36e5)}${p.hour < Infinity ? '/' + p.hour : ''} esta hora · ${recent(864e5)}${p.day < Infinity ? '/' + p.day : ''} hoy` + (stats.skipped ? tr` · ${stats.skipped} ya guardadas` : '');
+            if (!job.running && blockLeft() && !statusEl.textContent) status(tr`En reposo por seguridad: faltan ${clock(blockLeft())}`, 'err');
         }
         let toastT;
         Object.assign(ui, {
@@ -1501,15 +1751,18 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
             const make = (d, label, fn) => {
                 const b = h('button', { title: label, type: 'button' }, icon(d));
                 b.setAttribute('aria-label', label);
+                let pending = 0;                         // se puede pulsar las veces que quieras, sin esperar
                 b.onclick = async () => {
+                    pending++;
                     b.className = 'busy';
                     const good = await fn();
+                    if (--pending) return;
                     b.className = good ? 'done' : '';
-                    if (good) { b.replaceChildren(icon(ICON.ok)); setTimeout(() => { b.className = ''; b.replaceChildren(icon(d)); }, 2500); }
+                    if (good) { b.replaceChildren(icon(ICON.ok)); setTimeout(() => { if (!pending) b.className = ''; b.replaceChildren(icon(d)); }, 1500); }
                 };
                 return b;
             };
-            sh.append(make(ICON.one, 'Descargar lo que estoy viendo', () => quickPost(postCode(post), post)), make(ICON.all, 'Descargar todo el post', () => quickPost(postCode(post))));
+            sh.append(make(ICON.one, tr`Descargar lo que estoy viendo`, () => quickPost(postCode(post), post)), make(ICON.all, tr`Descargar todo el post`, () => quickPost(postCode(post))));
             for (const t of ['click', 'mousedown', 'mouseup', 'pointerdown', 'pointerup', 'dblclick', 'keydown']) box.addEventListener(t, e => e.stopPropagation());
             spot.parent.insertBefore(box, spot.before);
             hov.hidden = true;
@@ -1548,11 +1801,11 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
             const story = location.pathname.startsWith('/stories/');
             const inside = post && [...post.querySelectorAll('img, video')].some(m => { const b = m.getBoundingClientRect(); return b.width >= 150 && b.height >= 150 && e.clientX >= b.left && e.clientX <= b.right && e.clientY >= b.top && e.clientY <= b.bottom; });
             let opts;
-            if (story && inside) opts = [[ICON.one, 'Descargar esta historia', () => quickStory()], [ICON.all, 'Descargar todas', () => quickStory(true)]];
-            else if (grid?.getBoundingClientRect().height > 100 && (!post || post.tagName === 'MAIN' || post.tagName === 'SECTION')) { const c = codeIn(grid.getAttribute('href')); if (c) opts = [[ICON.all, 'Descargar todo el post', () => quickPost(c)]]; }
+            if (story && inside) opts = [[ICON.one, tr`Descargar esta historia`, () => quickStory()], [ICON.all, tr`Descargar todas`, () => quickStory(true)]];
+            else if (grid?.getBoundingClientRect().height > 100 && (!post || post.tagName === 'MAIN' || post.tagName === 'SECTION')) { const c = codeIn(grid.getAttribute('href')); if (c) opts = [[ICON.all, tr`Descargar todo el post`, () => quickPost(c)]]; }
             else if (inside) {
                 const c = /^\/reels\//.test(location.pathname) ? codeIn(location.pathname) : postCode(post);
-                if (c) opts = /^\/reels\//.test(location.pathname) ? [[ICON.one, 'Descargar este reel', () => quickPost(c)]] : [[ICON.one, 'Descargar lo que estoy viendo', () => quickPost(c, post)], [ICON.all, 'Descargar todo el post', () => quickPost(c)]];
+                if (c) opts = /^\/reels\//.test(location.pathname) ? [[ICON.one, tr`Descargar este reel`, () => quickPost(c)]] : [[ICON.one, tr`Descargar lo que estoy viendo`, () => quickPost(c, post)], [ICON.all, tr`Descargar todo el post`, () => quickPost(c)]];
             }
             if (!opts) return;
             e.preventDefault(); e.stopPropagation();
@@ -1566,11 +1819,11 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
         document.addEventListener('scroll', closeMenu, { passive: true, capture: true });
 
         window.addEventListener('beforeunload', e => { if (job.running) { e.preventDefault(); e.returnValue = ''; } });
-        GM_registerMenuCommand?.('Abrir panel', () => { if (panel.hidden) show('perfil'); });
-        GM_registerMenuCommand?.('Ajustes', () => { if (panel.hidden || panel.dataset.view !== 'ajustes') show('ajustes'); });
-        GM_registerMenuCommand?.('Olvidar historial y puntos de reanudación', () => { for (const k of GM_listValues().filter(k => /^(hist|st):/.test(k))) GM_setValue(k, k.startsWith('hist:') ? [] : {}); ui.toast('Historial borrado', 'ok'); });
-        if (other) ui.toast('Tienes dos copias de IG Archivo activas. Borra la antigua en Tampermonkey.', 'err');
-        else if (GM_getValue('version', '') !== VERSION) ui.toast(`IG Archivo ${VERSION} está funcionando`, 'ok');
+        GM_registerMenuCommand?.(tr`Abrir panel`, () => { if (panel.hidden) show('perfil'); });
+        GM_registerMenuCommand?.(tr`Ajustes`, () => { if (panel.hidden || panel.dataset.view !== 'ajustes') show('ajustes'); });
+        GM_registerMenuCommand?.(tr`Olvidar historial y puntos de reanudación`, () => { for (const k of GM_listValues().filter(k => /^(hist|st):/.test(k))) GM_setValue(k, k.startsWith('hist:') ? [] : {}); ui.toast(tr`Historial borrado`, 'ok'); });
+        if (other) ui.toast(tr`Tienes dos copias de IG Archivo activas. Borra la antigua en Tampermonkey.`, 'err');
+        else if (GM_getValue('version', '') !== VERSION) ui.toast(tr`IG Archivo ${VERSION} está funcionando`, 'ok');
         GM_setValue('version', VERSION);
         let url = '';
         setInterval(() => { if (url !== location.href) { url = location.href; refresh(); } }, 800);

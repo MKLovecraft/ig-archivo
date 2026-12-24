@@ -1,5 +1,7 @@
 # IG Archivo
 
+[English](README.en.md) · **Español**
+
 Script para descargar contenido de Instagram desde el navegador, en la versión más grande que Instagram entrega a la web y sin recomprimir.
 
 **[Instalar](https://raw.githubusercontent.com/MKLovecraft/ig-archivo/main/ig-archivo.user.js)** (necesitas [Tampermonkey](https://www.tampermonkey.net/))
@@ -12,6 +14,7 @@ Script para descargar contenido de Instagram desde el navegador, en la versión 
 - **Perfil completo en ZIP:** publicaciones, reels, historias, destacadas, etiquetadas y foto de perfil. Los perfiles grandes se dividen en partes.
 - **Solo lo nuevo:** si repites un perfil, baja únicamente lo que falta.
 - **Repetir historias:** cada historia se queda hasta que pases tú.
+- **Idioma:** español o inglés, en el engranaje.
 - **Página de inicio:** al entrar puede abrir tu perfil, Reels o tus guardados en vez del feed.
 
 ## Instalación

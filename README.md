@@ -56,6 +56,8 @@ Abrí el perfil, tocá el logo y después **Descargar perfil**. En **Modo y cali
 | **Directo, sin topes** | Consulta el perfil sin desplazarlo. Es el que más puede marcar la cuenta. |
 | **Directo, con topes** | Igual, con pausas largas y límites por hora y por día. |
 
+En **Velocidad** podés elegir **Media** o **Tranquila**: baja de a un archivo y con pausas. Conviene para perfiles o guardados grandes.
+
 Si Instagram avisa de demasiada actividad, el script se detiene.
 
 ### Descargar tus guardados
@@ -109,6 +111,8 @@ Open the profile, click the logo and then **Download profile**. Under **Mode and
 | **Free** | Scrolls the page and saves what Instagram already loads. Makes almost no extra requests. |
 | **Direct, no limits** | Queries the profile without scrolling. The most likely to get your account flagged. |
 | **Direct, with limits** | The same, with long pauses and hourly and daily limits. |
+
+Under **Speed** you can pick **Medium** or **Calm**: one file at a time, with pauses. Best for large profiles or saved lists.
 
 If Instagram warns about too much activity, the script stops.
 

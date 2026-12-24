@@ -2,7 +2,7 @@
 // @name         IG Archivo - perfiles completos en máxima calidad
 // @name:en      IG Archivo - full Instagram profiles in the highest quality
 // @namespace    ig-archivo
-// @version      1.10.1
+// @version      1.11.0
 // @icon         data:image/png;base64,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
 // @icon64       data:image/png;base64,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
 // @description  Descarga publicaciones, reels, historias, destacadas, etiquetadas y foto de perfil de Instagram en la mejor calidad disponible. Reanudable, ordenado en carpetas y sin topes: guarda lo que la propia web ya carga.
@@ -31,7 +31,7 @@
 (function () {
     'use strict';
 
-    const VERSION = '1.10.1';
+    const VERSION = '1.11.0';
 
     /* Idioma. Los textos están en español en el código; aquí está su versión en inglés. */
     const EN = {
@@ -105,6 +105,11 @@
         "Libre, sin topes": "Free, no limits",
         "Directo, sin topes": "Direct, no limits",
         "Directo, con topes": "Direct, with limits",
+        "Velocidad": "Speed",
+        "Rápida (como siempre)": "Fast (as before)",
+        "Media (pausas cortas)": "Medium (short pauses)",
+        "Tranquila (como a mano)": "Calm (like by hand)",
+        "Pausa entre archivos": "Pause between files",
         "Calidad de foto": "Photo quality",
         "Automática": "Automatic",
         "Revisar cada una": "Check every one",
@@ -221,12 +226,20 @@
         libre: { gap: [2e3, 4500], every: [40, 60], rest: [10e3, 25e3], hour: Infinity, day: Infinity },
         directo: { gap: [2e3, 4500], every: [40, 60], rest: [10e3, 25e3], hour: Infinity, day: Infinity }
     };
+    // Velocidad elegida en el panel. Se suma al modo y solo afecta a las descargas grandes, nunca a los botones sueltos.
+    // file: pausa tras cada archivo bajado; scroll: pausa al desplazar la página.
+    const SPEED = {
+        rapida: null,
+        media: { gap: [4e3, 8e3], every: [25, 40], rest: [20e3, 45e3], hour: 300, day: Infinity, file: [700, 1800], scroll: [3e3, 6e3] },
+        manual: { gap: [6e3, 12e3], every: [12, 20], rest: [45e3, 12e4], hour: 150, day: Infinity, file: [2500, 6e3], scroll: [5e3, 1e4] }
+    };
     const QUICK_GAP = 400;
     const SCROLL_GAP = [1400, 3200];
     const PARALLEL = 3;
 
     const DEFAULTS = {
         pace: 'libre',         // libre | directo | seguro
+        speed: 'rapida',       // rapida | media | manual
         quality: 'auto',       // auto | max | rapida
         codec: 'calidad',      // calidad | compatible
         info: true,
@@ -471,7 +484,8 @@
     let reqLog = GM_getValue('reqLog', []);
     let lastReq = 0, sinceRest = 0, restAt = rand(PACE.seguro.every);
     const recent = ms => reqLog.filter(t => t > Date.now() - ms).length;
-    const paceNow = () => PACE[cfg.pace] || PACE.seguro;
+    const calm = () => SPEED[cfg.speed] || null;
+    const paceNow = () => cfg.pace === 'seguro' ? PACE.seguro : calm() || PACE[cfg.pace] || PACE.seguro;
 
     async function sleep(ms, label) {
         const end = Date.now() + ms;
@@ -1033,7 +1047,13 @@
 
     // Guarda un lote. Devuelve cuántas había ya, cuántas son nuevas y las que fallaron.
     async function saveBatch(items, pathFor, sink, dirUser) {
-        const pool = makePool(PARALLEL), res = { present: 0, saved: 0, failed: [] };
+        const slow = calm(), lanes = makePool(slow ? 1 : PARALLEL), res = { present: 0, saved: 0, failed: [] };
+        // Con calma: de uno en uno y con una pausa después de cada archivo bajado de verdad.
+        const pool = !slow ? lanes : f => lanes(async () => {
+            const n = stats.files;
+            await f();
+            if (stats.files > n) await sleep(rand(slow.file), tr`Pausa entre archivos`).catch(() => { });     // si se detiene, corta el siguiente
+        });
         let halt = null;
         const running = new Set();
         for (const it of items) {
@@ -1047,7 +1067,7 @@
             ).finally(() => { running.delete(p); stats.items++; ui.refresh(); });
             running.add(p);
             // De una en una mientras haya que consultar detalles; si no, hasta PARALLEL a la vez.
-            while (running.size >= (cfg.quality === 'max' || probe.gains || probe.tries < 6 ? 1 : PARALLEL)) await Promise.race(running);
+            while (running.size >= (slow || cfg.quality === 'max' || probe.gains || probe.tries < 6 ? 1 : PARALLEL)) await Promise.race(running);
         }
         await Promise.all(running);
         if (halt) throw halt;
@@ -1175,7 +1195,7 @@
                 if (pageBlocked > began) block(tr`Instagram avisó a la web de demasiadas peticiones. Paro 3 horas; al volver sigue con lo que falte.`, 3);
                 if (profileHere() !== name) throw new Error(tr`Saliste del perfil: vuelve a él y pulsa descargar para seguir`);
                 window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
-                await sleep(rand(SCROLL_GAP), tr`Desplazando la página`);
+                await sleep(rand(calm()?.scroll || SCROLL_GAP), tr`Desplazando la página`);
                 const now = document.documentElement.scrollHeight;
                 still = now === height && !queue.length ? still + 1 : 0;
                 height = now;
@@ -1657,6 +1677,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
         const paceSel = select('pace', tr`Modo`, [['libre', tr`Libre, sin topes`], ['directo', tr`Directo, sin topes`], ['seguro', tr`Directo, con topes`]]);
         const qualSel = select('quality', tr`Calidad de foto`, [['auto', tr`Automática`], ['max', tr`Revisar cada una`], ['rapida', tr`Rápida`]]);
         const codecSel = select('codec', tr`Vídeo`, [['calidad', tr`Máxima resolución`], ['compatible', tr`Compatible (H.264)`]]);
+        const speedSel = select('speed', tr`Velocidad`, [['rapida', tr`Rápida (como siempre)`], ['media', tr`Media (pausas cortas)`], ['manual', tr`Tranquila (como a mano)`]]);
         const info = h('input', { type: 'checkbox', checked: cfg.info });
         info.onchange = () => { cfg.info = info.checked; saveCfg(); };
         const hint = h('div', { className: 'note' });
@@ -1709,7 +1730,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
             userRow, checks,
             canFolder() ? h('div', {}, destSel) : null,
             h('div', { className: 'row' }, folderName, canFolder() ? folderBtn : null),
-            newLine,
+            newLine, speedSel,
             h('div', { className: 'row' }, start, pause, stop),
             h('div', { className: 'row' }, boxBtn), h('div', { className: 'row' }, mineBtn),
             sectionEl, statusEl, bar, nums, h('div', { className: 'row' }, again),

@@ -26,7 +26,8 @@ IG Archivo agrega botones de descarga a Instagram. Baja la versión más grande 
 - **Un clic por foto o video:** al lado de compartir, un botón baja lo que estás viendo y otro baja todo el post.
 - **Historias, destacadas y reels:** tienen sus propios botones en pantalla.
 - **Perfil completo en ZIP:** publicaciones, reels, historias, destacadas, etiquetadas y foto de perfil. Los perfiles grandes se dividen en partes.
-- **Solo lo nuevo:** si repetís un perfil, baja únicamente lo que falta.
+- **Tus guardados:** baja todos los posts y reels que guardaste, sin tope de cantidad.
+- **Solo lo nuevo:** si repetís un perfil o tus guardados, baja únicamente lo que falta.
 - **Repetir historias (opcional):** cada historia se queda hasta que pases vos.
 - **Clic derecho:** las mismas opciones sobre fotos y videos. Con Mayús + clic derecho sale el menú normal.
 - **Entrar donde quieras:** Instagram puede abrir en tu perfil, Reels o tus guardados en vez del feed.
@@ -57,6 +58,10 @@ Abrí el perfil, tocá el logo y después **Descargar perfil**. En **Modo y cali
 
 Si Instagram avisa de demasiada actividad, el script se detiene.
 
+### Descargar tus guardados
+
+Tocá el logo desde cualquier página de Instagram y después **Descargar mis guardados**. Si lo detenés, la próxima vez sigue donde quedó.
+
 ### Tené en cuenta
 
 - Ningún descargador puede garantizar que Instagram no avise o limite tu cuenta.
@@ -75,7 +80,8 @@ IG Archivo adds download buttons to Instagram. It saves the largest version Inst
 - **One click per photo or video:** next to share, one button saves what you're viewing and the other saves the whole post.
 - **Stories, highlights and reels:** they have their own on-screen buttons.
 - **Whole profile as ZIP:** posts, reels, stories, highlights, tagged posts and profile picture. Large profiles are split into parts.
-- **Only what's new:** run a profile again and it downloads just what's missing.
+- **Your saved posts:** downloads every post and reel you've saved, however many there are.
+- **Only what's new:** run a profile or your saved posts again and it downloads just what's missing.
 - **Repeat stories (optional):** each story stays until you move on.
 - **Right-click:** the same options on photos and videos. Shift + right-click opens the normal menu.
 - **Start where you like:** Instagram can open on your profile, Reels or your saved posts instead of the feed.
@@ -105,6 +111,10 @@ Open the profile, click the logo and then **Download profile**. Under **Mode and
 | **Direct, with limits** | The same, with long pauses and hourly and daily limits. |
 
 If Instagram warns about too much activity, the script stops.
+
+### Download your saved posts
+
+Click the logo from any Instagram page and then **Download my saved posts**. If you stop it, next time it continues where it left off.
 
 ### Keep in mind
 

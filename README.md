@@ -1,48 +1,120 @@
-# IG Archivo
+<div align="center">
 
-[English](README.en.md) · **Español**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/logo-oscuro.png">
+  <img src="img/logo-claro.png" alt="IG Archivo" width="420">
+</picture>
 
-Script para descargar contenido de Instagram desde el navegador, en la versión más grande que Instagram entrega a la web y sin recomprimir.
+**Descargá fotos, reels, historias y perfiles completos de Instagram en máxima calidad, desde el navegador**
 
-**[Instalar](https://raw.githubusercontent.com/MKLovecraft/ig-archivo/main/ig-archivo.user.js)** (necesitas [Tampermonkey](https://www.tampermonkey.net/))
+Download Instagram photos, reels, stories and whole profiles in the highest quality, from your browser
 
-## Qué hace
+**[⬇ Instalar · Install](https://raw.githubusercontent.com/MKLovecraft/ig-archivo/main/ig-archivo.user.js)**
 
-- **Botones junto a compartir:** uno baja la foto o el vídeo que estás viendo y otro baja todo el post.
-- **Historias, destacadas y reels:** botones propios en pantalla.
-- **Clic derecho:** las mismas opciones sobre fotos y vídeos. Con Mayús + clic derecho sale el menú normal.
+[Español](#español) · [English](#english)
+
+</div>
+
+## Español
+
+![Botones de descarga en una publicación y panel para descargar un perfil](img/captura.png)
+
+IG Archivo agrega botones de descarga a Instagram. Baja la versión más grande que Instagram entrega a la web, sin volver a comprimirla.
+
+### Qué hace
+
+- **Un clic por foto o video:** al lado de compartir, un botón baja lo que estás viendo y otro baja todo el post.
+- **Historias, destacadas y reels:** tienen sus propios botones en pantalla.
 - **Perfil completo en ZIP:** publicaciones, reels, historias, destacadas, etiquetadas y foto de perfil. Los perfiles grandes se dividen en partes.
-- **Solo lo nuevo:** si repites un perfil, baja únicamente lo que falta.
-- **Repetir historias:** cada historia se queda hasta que pases tú.
-- **Idioma:** español o inglés, en el engranaje.
-- **Página de inicio:** al entrar puede abrir tu perfil, Reels o tus guardados en vez del feed.
+- **Solo lo nuevo:** si repetís un perfil, baja únicamente lo que falta.
+- **Repetir historias (opcional):** cada historia se queda hasta que pases vos.
+- **Clic derecho:** las mismas opciones sobre fotos y videos. Con Mayús + clic derecho sale el menú normal.
+- **Entrar donde quieras:** Instagram puede abrir en tu perfil, Reels o tus guardados en vez del feed.
+- **En español e inglés:** se cambia en el engranaje.
 
-## Instalación
+### Instalar
 
-1. Instala Tampermonkey.
-2. En Chrome, Edge o Brave, abre los detalles de la extensión y activa **Permitir scripts de usuario**.
-3. Abre el enlace **Instalar** y confirma.
-4. Recarga Instagram. Aparecen el logo y un engranaje abajo a la derecha.
+1. Instalá [Tampermonkey](https://www.tampermonkey.net/) en tu navegador.
+2. En Chrome, Edge o Brave, abrí los detalles de la extensión y activá **Permitir scripts de usuario**. En Firefox no hace falta.
+3. Abrí **[Instalar](https://raw.githubusercontent.com/MKLovecraft/ig-archivo/main/ig-archivo.user.js)** y confirmá.
+4. Recargá Instagram. El logo y un engranaje aparecen abajo a la derecha.
 
-## Modos para perfiles
+Tampermonkey avisa o actualiza solo cuando hay una versión nueva, según cómo lo tengas configurado.
+
+### Ajustes
+
+<img src="img/ajustes.png" alt="Ajustes de IG Archivo" width="400">
+
+### Descargar un perfil
+
+Abrí el perfil, tocá el logo y después **Descargar perfil**. En **Modo y calidad** elegís cómo:
 
 | Modo | Cómo funciona |
 |---|---|
-| Libre | Desplaza la página y guarda lo que Instagram ya carga. Casi no hace consultas extra. |
-| Directo, sin topes | Consulta el perfil sin desplazarlo. Es el que más puede marcar la cuenta. |
-| Directo, con topes | Igual, con pausas largas y límites por hora y por día. |
+| **Libre** | Desplaza la página y guarda lo que Instagram ya carga. Casi no hace consultas extra. |
+| **Directo, sin topes** | Consulta el perfil sin desplazarlo. Es el que más puede marcar la cuenta. |
+| **Directo, con topes** | Igual, con pausas largas y límites por hora y por día. |
 
 Si Instagram avisa de demasiada actividad, el script se detiene.
 
-## Límites
+### Tené en cuenta
 
 - Ningún descargador puede garantizar que Instagram no avise o limite tu cuenta.
-- El original que subió cada persona no se puede obtener: Instagram ya lo comprimió.
-- De las cuentas privadas solo se puede bajar lo que ya puedes ver.
-- Es un proyecto independiente, sin relación con Instagram ni con Meta.
+- El archivo original que subió cada persona no se puede obtener: Instagram ya lo comprimió.
+- De las cuentas privadas solo se puede bajar lo que ya podés ver.
+- Respetá los derechos de autor y la privacidad de los demás.
 
-Respeta los derechos de autor y la privacidad de los demás.
+## English
 
-## Créditos y licencia
+![Download buttons on a post and the panel to download a profile](img/screenshot.png)
 
-GPL-3.0. Algunas consultas y cabeceras provienen de [IG Helper](https://github.com/SN-Koarashi/ig-helper), de SN-Koarashi (GPL-3.0). Incluye [Mediabunny](https://mediabunny.dev) 1.34.5 (MPL-2.0, ver `LICENSE-mediabunny`) para unir vídeo y audio.
+IG Archivo adds download buttons to Instagram. It saves the largest version Instagram serves to the web, without compressing it again.
+
+### What it does
+
+- **One click per photo or video:** next to share, one button saves what you're viewing and the other saves the whole post.
+- **Stories, highlights and reels:** they have their own on-screen buttons.
+- **Whole profile as ZIP:** posts, reels, stories, highlights, tagged posts and profile picture. Large profiles are split into parts.
+- **Only what's new:** run a profile again and it downloads just what's missing.
+- **Repeat stories (optional):** each story stays until you move on.
+- **Right-click:** the same options on photos and videos. Shift + right-click opens the normal menu.
+- **Start where you like:** Instagram can open on your profile, Reels or your saved posts instead of the feed.
+- **In English and Spanish:** change it in the gear menu.
+
+### Install
+
+1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser.
+2. In Chrome, Edge or Brave, open the extension's details and turn on **Allow User Scripts**. Firefox doesn't need this.
+3. Open **[Install](https://raw.githubusercontent.com/MKLovecraft/ig-archivo/main/ig-archivo.user.js)** and confirm.
+4. Reload Instagram. The logo and a gear appear at the bottom right.
+
+Tampermonkey notifies you or updates by itself when there's a new version, depending on your settings.
+
+### Settings
+
+<img src="img/settings.png" alt="IG Archivo settings" width="400">
+
+### Download a profile
+
+Open the profile, click the logo and then **Download profile**. Under **Mode and quality** you choose how:
+
+| Mode | How it works |
+|---|---|
+| **Free** | Scrolls the page and saves what Instagram already loads. Makes almost no extra requests. |
+| **Direct, no limits** | Queries the profile without scrolling. The most likely to get your account flagged. |
+| **Direct, with limits** | The same, with long pauses and hourly and daily limits. |
+
+If Instagram warns about too much activity, the script stops.
+
+### Keep in mind
+
+- No downloader can guarantee that Instagram won't warn or limit your account.
+- The original file each person uploaded can't be obtained: Instagram has already compressed it.
+- For private accounts, you can only download what you can already see.
+- Respect other people's copyright and privacy.
+
+---
+
+Proyecto independiente, sin relación con Instagram ni con Meta · Independent project, not affiliated with Instagram or Meta.
+
+GPL-3.0. Algunas consultas y cabeceras provienen de · Some queries and headers come from [IG Helper](https://github.com/SN-Koarashi/ig-helper), SN-Koarashi (GPL-3.0). Incluye · Includes [Mediabunny](https://mediabunny.dev) 1.34.5 (MPL-2.0, [`LICENSE-mediabunny`](LICENSE-mediabunny)).
